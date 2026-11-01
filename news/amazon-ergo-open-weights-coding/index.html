@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon gave away a trillion-parameter coding model, and the catch is 626 gigabytes | The Dispatch</title>
+<meta name="description" content="Amazon&#39;s Ergo is an open-weights model for coding agents that costs $1 per million input tokens on Bedrock and works with Claude Code, Codex and OpenCode. Here is how it really compares, what the licence allows, and how to try it without buying a rack of GPUs.">
+<link rel="canonical" href="https://badeifer.github.io/news/amazon-ergo-open-weights-coding/">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-03">
+<meta property="og:site_name" content="Bade&#39;s Mod Shop">
+<meta property="og:title" content="Amazon gave away a trillion-parameter coding model, and the catch is 626 gigabytes">
+<meta property="og:description" content="Amazon&#39;s Ergo is an open-weights model for coding agents that costs $1 per million input tokens on Bedrock and works with Claude Code, Codex and OpenCode. Here is how it really compares, what the licence allows, and how to try it without buying a rack of GPUs.">
+<meta property="og:url" content="https://badeifer.github.io/news/amazon-ergo-open-weights-coding/">
+<meta property="og:image" content="https://badeifer.github.io/media/og/news-amazon-ergo-open-weights-coding.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Amazon gave away a trillion-parameter coding model, and the catch is 626 gigabytes: Amazon&#39;s Ergo is an open-weights model for coding agents that costs $1 per million input tokens on Bedrock and works with Claude Code, Codex and OpenCode. Here is how it really compares, what the licence allows, and how to try it without buying a rack of GPUs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amazon gave away a trillion-parameter coding model, and the catch is 626 gigabytes">
+<meta name="twitter:description" content="Amazon&#39;s Ergo is an open-weights model for coding agents that costs $1 per million input tokens on Bedrock and works with Claude Code, Codex and OpenCode. Here is how it really compares, what the licence allows, and how to try it without buying a rack of GPUs.">
+<meta name="twitter:image" content="https://badeifer.github.io/media/og/news-amazon-ergo-open-weights-coding.jpg">
+<meta name="theme-color" content="#141833">
+<link rel="icon" href="../../assets/avatar.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../media/avatar-512.png">
+<link rel="preload" href="../../assets/fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Amazon gave away a trillion-parameter coding model, and the catch is 626 gigabytes","description":"Amazon's Ergo is an open-weights model for coding agents that costs $1 per million input tokens on Bedrock and works with Claude Code, Codex and OpenCode. Here is how it really compares, what the licence allows, and how to try it without buying a rack of GPUs.","datePublished":"2026-12-03","dateModified":"2026-12-03","url":"https://badeifer.github.io/news/amazon-ergo-open-weights-coding/","image":"https://badeifer.github.io/media/og/news-amazon-ergo-open-weights-coding.jpg","author":{"@type":"Organization","name":"Bade's Mod Shop","url":"https://badeifer.github.io/"},"publisher":{"@type":"Organization","name":"Bade's Mod Shop","logo":{"@type":"ImageObject","url":"https://badeifer.github.io/media/avatar-512.png"}},"keywords":"Amazon Ergo, open weights, Amazon Bedrock, coding agents, Claude Code, Codex, OpenCode, Kiro, Kimi K3.1 Pro, Hugging Face, vLLM, SGLang, LiteLLM, mixture of experts, re:Invent"}</script>
+<script>try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme');document.documentElement.dataset.theme=t==='day'?'day':'night'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="mark" href="../../"><img src="../../assets/avatar.svg" alt="" width="40" height="40">Bade&#39;s Mod Shop</a>
+  <nav class="nav" aria-label="Sections"><a href="../../news/">News</a><a href="../../#edge">Widgets</a><a href="../../#streamdeck">Stream Deck keys</a><a href="../../#skills">Skills</a><a href="../../#plugins">Plugins</a><a href="../../#claude">Claude mods</a><a href="../../#obsidian">Obsidian</a><a href="../../#toolbox">Toolbox</a><a href="../../#support">Support</a></nav>
+  <div class="theme" role="group" aria-label="Colour mode">
+    <button type="button" data-mode="night" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>Night</button>
+    <button type="button" data-mode="day" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path stroke="currentColor" stroke-width="2.2" stroke-linecap="square" d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>Day</button>
+  </div>
+</header>
+<main id="main" class="article t-tools">
+  <p class="crumb"><a href="../../news/">The Dispatch</a></p>
+  <header class="article-head">
+    <h1>Amazon gave away a trillion-parameter coding model, and the catch is 626 gigabytes</h1>
+    <p class="article-dek">Amazon&#39;s Ergo is an open-weights model for coding agents that costs $1 per million input tokens on Bedrock and works with Claude Code, Codex and OpenCode. Here is how it really compares, what the licence allows, and how to try it without buying a rack of GPUs.</p>
+    <p class="story-meta"><span class="topic t-tools">AI tools</span><time datetime="2026-12-03">December 3, 2026</time><span>5 min read</span></p>
+  </header>
+  <div class="article-art"><img class="cover" src="../../media/news/covers/amazon-ergo-open-weights-coding.png" width="176" height="88" alt="" decoding="async"></div>
+  <div class="prose"><p>Amazon released Ergo on Tuesday, 1 December, a coding model whose weights anyone can download, fine-tune and ship inside a commercial product. On Amazon&#39;s own Bedrock service it costs $1 per million input tokens and $3 per million output, which puts a capable agent model into the price range where you stop checking the bill after every run.</p>
+<p>Ergo arrives with a sensible amount of honesty in the paperwork. The model card says plainly that Ergo is beaten by the best closed models on first attempts and by at least one open rival on most public benchmarks.</p>
+<h2>What Amazon actually shipped</h2>
+<p>Ergo is a mixture-of-experts model, a design where each layer holds many small specialist networks and a router picks a few of them for every token. It has 1.1 trillion parameters in total, but only 55 billion do any work on a given token: 8 of 256 routed experts, plus one shared expert per layer. That is why it can be fast. It reads up to about one million tokens of context and writes up to 128,000.</p>
+<p>It is text only, so no screenshots or diagrams, and it always reasons before answering, which burns extra output tokens on easy jobs.</p>
+<p>Amazon built it for agent work: planning a change, calling tools, running tests and checking its own results over long sessions. Bedrock serves it at more than 400 output tokens per second on Amazon&#39;s Trainium3 chips. A faster &quot;Turbo&quot; mode, claimed at about 2,200 tokens per second, is in limited preview with no price yet.</p>
+<h2>How it stacks up, using Amazon&#39;s own numbers</h2>
+<p>Amazon&#39;s headline claim is narrow and, on its own tables, accurate: Ergo ranks first among US open-weights models on all seven coding benchmarks it reports. The word doing the work there is &quot;US&quot;.</p>
+<p>Moonshot AI&#39;s Kimi K3.1 Pro, also open weights, beats Ergo on most of the public tests in Amazon&#39;s own model card. On DeepSWE it scores 77.9 to Ergo&#39;s 74.2. On Terminal-Bench 4.0, which measures how well an agent gets real work done in a shell, the gap is wider: 63.3 to 46.2. Ergo wins on FrontierSWE v2 by about two points and on Amazon&#39;s internal FMR-Bench tasks by about seven.</p>
+<figure class="fig"><img src="../../media/news/amazon-ergo-open-weights-coding/benchmarks.svg" alt="Bar chart comparing Amazon Ergo and Kimi K3.1 Pro on six benchmarks. Ergo leads on FMR-Bench AI SWE, 65.4 to 58.6, and FrontierSWE v2, 31.5 to 29.3. Kimi leads on DeepSWE, 77.9 to 74.2, Terminal-Bench 4.0, 63.3 to 46.2, ProgramBench, 24.1 to 23.5, and Terminal-Bench Science 0.1, 35.7 to 21.3." loading="lazy" decoding="async"><figcaption>Ergo against the strongest open rival in Amazon&#39;s model card. Most figures are Amazon&#39;s own runs. Chart: The Dispatch.</figcaption></figure>
+<p>Against closed models the picture is clearer still. On those internal tasks, Amazon puts Claude Opus 5.5 at 85.3 and GPT-6 Astra at 80.8, against Ergo&#39;s 65.4. Where Ergo does compete is the cost of finishing a job. Amazon says Ergo averaged 14.3 minutes and $1.41 per task on that internal set, against 21.7 minutes and $1.58 for Kimi.</p>
+<p>Nearly all of these are Amazon&#39;s own runs on Amazon&#39;s hardware. Treat them as a reason to try it, not as a verdict.</p>
+<blockquote><p>An open model that is good enough and cheap enough changes who gets to run agents all day.</p></blockquote>
+<h2>The catch is the size of the box</h2>
+<p>&quot;Open weights&quot; means you get the trained model, not the training data or the code that made it. It also means you get all of it. Even though only 55 billion parameters are active per token, every one of the 1.1 trillion has to sit in memory, because the router can call on any expert at any moment.</p>
+<figure class="fig"><img src="../../media/news/amazon-ergo-open-weights-coding/weights.svg" alt="Bar chart of Ergo&#39;s weight sizes: 626 GB in MXFP4, 1.17 TB in MXFP8 and 2.22 TB in BF16. A dashed line at 640 GB marks the memory of eight 80 GB GPUs, just above the smallest download." loading="lazy" decoding="async"><figcaption>Weights alone, before any memory for the context window. Sizes from Amazon&#39;s model card. Chart: The Dispatch.</figcaption></figure>
+<p>The smallest download, in the compressed MXFP4 format, is 626 GB. The full-precision BF16 copy used for fine-tuning is 2.22 TB. vLLM and SGLang, the two popular open serving engines, supported it on day one. Self-hosting is realistic for a company with a GPU cluster, not for a desktop. For most readers, &quot;open&quot; will mean Bedrock or a third-party host.</p>
+<h2>The licence, in plain terms</h2>
+<p>The Amazon Ergo Open-Weights License is free and permissive for most uses: run it, modify it, fine-tune it, redistribute it and build it into products. The restrictions worth knowing, as summarised by PPC Land from the licence text:</p>
+<ul><li>If you sell Ergo itself as a hosted model service and that business passes $20 million in gross revenue over any 12 months, you need a separate agreement with Amazon. Using it internally or inside your own product does not count.</li><li>You may not use it to try to rebuild its training data.</li><li>It is not meant for users under 18 or for &quot;high-risk&quot; uses as defined by the EU AI Act.</li><li>It comes with no warranty, and once you self-host, safety is your job.</li></ul>
+<h2>How to try it this week</h2>
+<p>The cheapest route is Bedrock. The model ID is <code>amazon.ergo-1.0</code>, called through the <code>us.amazon.ergo-1.0</code> or <code>global.amazon.ergo-1.0</code> inference profiles; there is no single-region option. Global pricing is $1.00 in and $3.00 out per million tokens, US-only routing costs 10 percent more. Bedrock runs it with zero data retention, and AWS says prompts are not used for training.</p>
+<ol><li>Create a Bedrock API key in the AWS console and pick the profile that matches your data rules.</li><li>Point an OpenAI-compatible client at Bedrock&#39;s <code>/openai/v1</code> endpoint, or use the Converse API. Keep the output budget at 8,192 tokens or more, because reasoning eats into it.</li><li>For a coding agent, Codex, OpenCode and Amazon&#39;s Kiro connect directly. Claude Code needs a LiteLLM proxy in between, according to the Bedrock model card. If you add one, run a current release: LiteLLM has had several actively exploited bugs this year, and a proxy that holds your cloud keys is a target.</li><li>Follow Amazon&#39;s own advice and let the agent run tests on its changes, and review before merging. The model card warns it can write confident code that fails.</li></ol>
+<h2>Why it matters past this week</h2>
+<p>In Amazon&#39;s own comparison the best open coding model is still Kimi, from Beijing-based Moonshot AI, and plenty of US companies are cautious about what they run. Ergo gives those teams a domestic option that is close to the front, cheap to call and legally simple to ship. It is not the best model you can use. It may be the one your legal team says yes to, and that tends to decide more than benchmarks do.</p></div>
+  <section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://huggingface.co/Amazon-FMR/Ergo" rel="noopener">Amazon Frontier Model Research, Ergo model card on Hugging Face</a></li><li><a href="https://www.aboutamazon.com/amazon-ergo" rel="noopener">Amazon, Introducing Amazon Ergo: A fast, cost-effective open-weights model</a></li><li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html" rel="noopener">AWS, Amazon Ergo-1.0 model card, Amazon Bedrock User Guide</a></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/" rel="noopener">AWS, Amazon Ergo open weight foundation model is now available on Amazon Bedrock</a></li><li><a href="https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/" rel="noopener">TestingCatalog, Amazon releases Ergo open-weights model for coding agents</a></li><li><a href="https://ppc.land/amazon-makes-its-1-1-trillion-parameter-ergo-model-free-to-download/" rel="noopener">PPC Land, Amazon makes its 1.1 trillion-parameter Ergo model free to download</a></li></ol></section>
+  <p class="made">Written with AI for Bade&#39;s Mod Shop. Facts are checked against the sources above on the day of publishing; if one is wrong, <a href="https://github.com/Badeifer/badeifer.github.io/issues/new">open an issue</a>.</p>
+  <p class="tags"><span>Amazon Ergo</span><span>open weights</span><span>Amazon Bedrock</span><span>coding agents</span><span>Claude Code</span><span>Codex</span><span>OpenCode</span><span>Kiro</span><span>Kimi K3.1 Pro</span><span>Hugging Face</span><span>vLLM</span><span>SGLang</span><span>LiteLLM</span><span>mixture of experts</span><span>re:Invent</span></p>
+  <nav class="story-nav" aria-label="More stories"><a class="next-story" href="../../news/docker-sandboxes-kit-key-redirect/"><span>Newer</span>Docker Sandboxes saved where your API key may go, then never checked it</a><a class="next-story" href="../../news/rejetto-hfs-relay-check-point-kev/"><span>Older</span>A forgotten file server became the drop box for a Check Point firewall heist</a></nav>
+</main>
+<footer class="foot">
+  <p>Bade&#39;s Mod Shop, 2026. Updates and issues on <a href="https://github.com/Badeifer">GitHub</a>. Stuck? <a href="../../#help">Get help</a>.</p>
+  <p class="fine">Privacy: no cookies, no analytics, nothing loaded from other sites. Your Night or Day choice is saved in your own browser. The site is hosted on GitHub Pages, which keeps standard server logs under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+  <p class="fine">Corsair, iCUE, Xeneon, Elgato, Stream Deck, NVIDIA, Obsidian and Claude are trademarks of their owners. These are independent projects, not made by or endorsed by them.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

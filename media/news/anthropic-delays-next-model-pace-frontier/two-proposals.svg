@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <title>Anthropic's and OpenAI's 30 November 2026 safety proposals compared</title>
+  <rect width="1600" height="900" fill="#0b0e26"/>
+  <text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">Same day, two very different brakes</text>
+  <text x="80" y="122" fill="#a9aecf" font-size="24">What each lab's 30 November 2026 essay proposes. Sources: darioamodei.com and openai.com.</text>
+
+  <rect x="80" y="170" width="700" height="660" rx="12" fill="none" stroke="#c59bff" stroke-width="3"/>
+  <text x="110" y="222" fill="#c59bff" font-size="32" font-weight="700">Anthropic (Dario Amodei)</text>
+  <g font-size="24">
+    <text x="110" y="290" fill="#a9aecf">Who enforces</text>
+    <text x="110" y="324" fill="#ede6d3">Federal law; states may add more</text>
+    <text x="110" y="392" fill="#a9aecf">Who tests</text>
+    <text x="110" y="426" fill="#ede6d3">Government or licensed third parties</text>
+    <text x="110" y="494" fill="#a9aecf">Can a release be blocked</text>
+    <text x="110" y="528" fill="#ede6d3">Yes, and internal training runs too</text>
+    <text x="110" y="596" fill="#a9aecf">Measure of "too capable"</text>
+    <text x="110" y="630" fill="#ede6d3">Capability thresholds, not compute</text>
+    <text x="110" y="698" fill="#a9aecf">Self-improvement</text>
+    <text x="110" y="732" fill="#ede6d3">60 to 90 day legal wait</text>
+    <text x="110" y="790" fill="#a9aecf">Already doing: 6+ week delay, 14-day wait</text>
+  </g>
+
+  <rect x="820" y="170" width="700" height="660" rx="12" fill="none" stroke="#a9aecf" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="850" y="222" fill="#ede6d3" font-size="32" font-weight="700">OpenAI (Altman, Brockman)</text>
+  <g font-size="24">
+    <text x="850" y="290" fill="#a9aecf">Who enforces</text>
+    <text x="850" y="324" fill="#ede6d3">Shared standards among developers</text>
+    <text x="850" y="392" fill="#a9aecf">Who tests</text>
+    <text x="850" y="426" fill="#ede6d3">Not specified</text>
+    <text x="850" y="494" fill="#a9aecf">Can a release be blocked</text>
+    <text x="850" y="528" fill="#ede6d3">Safeguards required past each threshold</text>
+    <text x="850" y="596" fill="#a9aecf">Measure of "too capable"</text>
+    <text x="850" y="630" fill="#ede6d3">Perplexity plus other evaluations</text>
+    <text x="850" y="698" fill="#a9aecf">Self-improvement</text>
+    <text x="850" y="732" fill="#ede6d3">No specific waiting period</text>
+    <text x="850" y="790" fill="#a9aecf">Already did: training pause in September</text>
+  </g>
+  <text x="80" y="870" fill="#a9aecf" font-size="22">Diagram: The Dispatch.</text>
+</svg>

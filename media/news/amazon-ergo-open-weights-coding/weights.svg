@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+<title>Amazon Ergo weight downloads: 626 GB in MXFP4, 1.17 TB in MXFP8, 2.22 TB in BF16</title>
+<rect width="1600" height="700" fill="#0b0e26"/>
+<text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">Free to download, not free to run</text>
+<text x="80" y="122" fill="#a9aecf" font-size="24">Size of Ergo's weights by precision. All 1.1 trillion parameters must sit in memory, even though 55 billion work per token.</text>
+<line x1="420.0" y1="180" x2="420.0" y2="540" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="420.0" y="574" fill="#a9aecf" font-size="22" text-anchor="middle">0 GB</text>
+<line x1="640.8333333333333" y1="180" x2="640.8333333333333" y2="540" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="640.8333333333333" y="574" fill="#a9aecf" font-size="22" text-anchor="middle">500 GB</text>
+<line x1="861.6666666666666" y1="180" x2="861.6666666666666" y2="540" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="861.6666666666666" y="574" fill="#a9aecf" font-size="22" text-anchor="middle">1,000 GB</text>
+<line x1="1082.5" y1="180" x2="1082.5" y2="540" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="1082.5" y="574" fill="#a9aecf" font-size="22" text-anchor="middle">1,500 GB</text>
+<line x1="1303.3333333333333" y1="180" x2="1303.3333333333333" y2="540" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="1303.3333333333333" y="574" fill="#a9aecf" font-size="22" text-anchor="middle">2,000 GB</text>
+<text x="80" y="236" fill="#ede6d3" font-size="28" font-weight="700">MXFP4</text>
+<text x="80" y="270" fill="#a9aecf" font-size="21">default download</text>
+<rect x="420" y="206" width="276.5" height="60" fill="#74d6bb"/>
+<text x="720" y="246" fill="#ede6d3" font-size="26" font-weight="700">626 GB</text>
+<text x="80" y="351" fill="#ede6d3" font-size="28" font-weight="700">MXFP8</text>
+<rect x="420" y="321" width="516.8" height="60" fill="#74d6bb"/>
+<text x="950.8" y="361" fill="#ede6d3" font-size="26" font-weight="700">1.17 TB</text>
+<text x="80" y="466" fill="#ede6d3" font-size="28" font-weight="700">BF16</text>
+<text x="80" y="500" fill="#a9aecf" font-size="21">for fine-tuning in Transformers</text>
+<rect x="420" y="436" width="980.5" height="60" fill="#74d6bb"/>
+<text x="1414.5" y="476" fill="#ede6d3" font-size="26" font-weight="700">2.22 TB</text>
+<line x1="702.7" y1="180" x2="702.7" y2="540" stroke="#ede6d3" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="712.7" y="172" fill="#ede6d3" font-size="21">640 GB: eight 80 GB GPUs</text>
+<text x="80" y="630" fill="#a9aecf" font-size="22">Weights only. The 1M-token context window needs extra memory on top. Sizes from Amazon's Hugging Face model card.</text>
+</svg>
