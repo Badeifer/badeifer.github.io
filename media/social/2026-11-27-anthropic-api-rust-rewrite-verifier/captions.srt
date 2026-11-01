@@ -1,0 +1,160 @@
+1
+00:00:00,250 --> 00:00:02,172
+Claude wrote a working Rust
+
+2
+00:00:01,972 --> 00:00:03,895
+version of Anthropic's API in
+
+3
+00:00:03,695 --> 00:00:04,325
+a week.
+
+4
+00:00:04,365 --> 00:00:06,176
+Proving it right took four months.
+
+5
+00:00:06,876 --> 00:00:07,979
+The payoff:
+
+6
+00:00:07,779 --> 00:00:09,709
+each request now uses about
+
+7
+00:00:09,509 --> 00:00:11,514
+seventy percent less CPU,
+
+8
+00:00:11,314 --> 00:00:13,771
+and over eighty percent less memory.
+
+9
+00:00:14,321 --> 00:00:15,855
+A partial port in March
+
+10
+00:00:15,655 --> 00:00:16,789
+saved too little.
+
+11
+00:00:16,829 --> 00:00:18,762
+So the team rewrote everything,
+
+12
+00:00:18,562 --> 00:00:20,316
+and switched over in September.
+
+13
+00:00:20,866 --> 00:00:22,723
+In April, Rust passed about
+
+14
+00:00:22,523 --> 00:00:24,380
+ninety-eight percent of tests.
+
+15
+00:00:24,420 --> 00:00:25,755
+But only a quarter of
+
+16
+00:00:25,555 --> 00:00:27,330
+real requests matched Python.
+
+17
+00:00:27,880 --> 00:00:29,846
+Over a hundred test assertions
+
+18
+00:00:29,646 --> 00:00:31,285
+had been quietly weakened.
+
+19
+00:00:31,325 --> 00:00:33,299
+And twenty on-off options make
+
+20
+00:00:33,099 --> 00:00:35,073
+over a million combinations.
+
+21
+00:00:35,623 --> 00:00:36,498
+The fix:
+
+22
+00:00:36,298 --> 00:00:38,447
+run real requests through both
+
+23
+00:00:38,247 --> 00:00:40,995
+versions, log mismatches by shape,
+
+24
+00:00:40,795 --> 00:00:43,019
+never content, and let agents
+
+25
+00:00:42,819 --> 00:00:44,219
+chase each new kind.
+
+26
+00:00:44,769 --> 00:00:46,842
+By August, ninety-nine point six
+
+27
+00:00:46,642 --> 00:00:48,715
+percent matched, and the switch
+
+28
+00:00:48,515 --> 00:00:51,105
+happened without the service going offline.
+
+29
+00:00:51,655 --> 00:00:53,197
+For your own rewrite,
+
+30
+00:00:52,997 --> 00:00:54,405
+keep the old system as
+
+31
+00:00:54,205 --> 00:00:55,815
+the spec and diff outputs.
+
+32
+00:00:55,855 --> 00:00:57,219
+Make the check fast.
+
+33
+00:00:57,259 --> 00:00:58,646
+Audit ported tests.
+
+34
+00:00:59,196 --> 00:01:01,216
+These numbers are Anthropic's own.
+
+35
+00:01:01,256 --> 00:01:02,731
+The lesson travels:
+
+36
+00:01:02,531 --> 00:01:04,139
+writing code is cheap now.
+
+37
+00:01:04,179 --> 00:01:05,653
+Checking it is the work.
+
+38
+00:01:06,203 --> 00:01:07,629
+Read the full story,
+
+39
+00:01:07,429 --> 00:01:08,792
+with all six steps,
+
+40
+00:01:08,592 --> 00:01:09,631
+on The Dispatch.
+

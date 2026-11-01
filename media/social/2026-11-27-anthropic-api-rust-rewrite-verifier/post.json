@@ -1,0 +1,6 @@
+{
+ "title": "Claude wrote Anthropic's Rust API in a week. Proving it took months",
+ "short": "Claude wrote a working Rust version of Anthropic's API in about a week. Making it match the old Python service took from April to August.\nFull story: https://badeifer.github.io/news/anthropic-api-rust-rewrite-verifier/\n#AI #Rust #ClaudeCode #softwareengineering",
+ "x": "Anthropic's Rust rewrite passed about 98% of its tests in April, yet only about 24% of real requests matched the old Python API. The fix was testing on live traffic. https://badeifer.github.io/news/anthropic-api-rust-rewrite-verifier/",
+ "linkedin": "Anthropic moved its Messages API from Python to Rust and says each request now uses about 70% less CPU. Claude wrote the first working version in about a week. Making it match the old service took from April to August.\n\nIn April the Rust code passed about 98% of tests, but only about 24% of real requests matched. The lesson for any agent-led rewrite: keep the old system as the spec, diff outputs and audit the tests the agent ported. https://badeifer.github.io/news/anthropic-api-rust-rewrite-verifier/"
+}
