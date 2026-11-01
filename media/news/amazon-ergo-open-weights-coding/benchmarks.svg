@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1090" viewBox="0 0 1600 1090" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+<title>Amazon Ergo versus Kimi K3.1 Pro on six coding benchmarks, from Amazon's model card</title>
+<rect width="1600" height="1090" fill="#0b0e26"/>
+<text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">Ergo wins Amazon's tests, Kimi wins most public ones</text>
+<text x="80" y="122" fill="#a9aecf" font-size="24">Scores out of 100, higher is better. Figures from Amazon's Hugging Face model card, 1 December 2026.</text>
+<rect x="80" y="150" width="28" height="22" fill="#74d6bb"/><text x="120" y="169" fill="#ede6d3" font-size="24">Amazon Ergo</text>
+<rect x="320" y="150" width="28" height="22" fill="#a9aecf" fill-opacity="0.55"/><text x="360" y="169" fill="#ede6d3" font-size="24">Kimi K3.1 Pro (Moonshot AI, open weights)</text>
+<line x1="560.0" y1="210" x2="560.0" y2="990" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="560.0" y="1020" fill="#a9aecf" font-size="22" text-anchor="middle">0</text>
+<line x1="785.0" y1="210" x2="785.0" y2="990" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="785.0" y="1020" fill="#a9aecf" font-size="22" text-anchor="middle">25</text>
+<line x1="1010.0" y1="210" x2="1010.0" y2="990" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="1010.0" y="1020" fill="#a9aecf" font-size="22" text-anchor="middle">50</text>
+<line x1="1235.0" y1="210" x2="1235.0" y2="990" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="1235.0" y="1020" fill="#a9aecf" font-size="22" text-anchor="middle">75</text>
+<line x1="1460.0" y1="210" x2="1460.0" y2="990" stroke="#a9aecf" stroke-opacity="0.2" stroke-width="2"/>
+<text x="1460.0" y="1020" fill="#a9aecf" font-size="22" text-anchor="middle">100</text>
+<text x="80" y="260" fill="#ede6d3" font-size="26" font-weight="700">FMR-Bench AI SWE</text>
+<text x="80" y="294" fill="#a9aecf" font-size="21">Amazon's internal held-out tasks</text>
+<rect x="560" y="234" width="588.6" height="38" fill="#74d6bb"/>
+<text x="1160.6" y="262" fill="#ede6d3" font-size="24" font-weight="700">65.4</text>
+<rect x="560" y="280" width="527.4" height="38" fill="#a9aecf" fill-opacity="0.55"/>
+<text x="1099.4" y="308" fill="#a9aecf" font-size="24">58.6</text>
+<text x="80" y="390" fill="#ede6d3" font-size="26" font-weight="700">FrontierSWE v2</text>
+<rect x="560" y="364" width="283.5" height="38" fill="#74d6bb"/>
+<text x="855.5" y="392" fill="#ede6d3" font-size="24" font-weight="700">31.5</text>
+<rect x="560" y="410" width="263.7" height="38" fill="#a9aecf" fill-opacity="0.55"/>
+<text x="835.7" y="438" fill="#a9aecf" font-size="24">29.3</text>
+<text x="80" y="520" fill="#ede6d3" font-size="26" font-weight="700">DeepSWE</text>
+<rect x="560" y="494" width="667.8" height="38" fill="#74d6bb"/>
+<text x="1239.8" y="522" fill="#ede6d3" font-size="24" font-weight="700">74.2</text>
+<rect x="560" y="540" width="701.1" height="38" fill="#a9aecf" fill-opacity="0.55"/>
+<text x="1273.1" y="568" fill="#a9aecf" font-size="24">77.9</text>
+<text x="80" y="650" fill="#ede6d3" font-size="26" font-weight="700">Terminal-Bench 4.0</text>
+<rect x="560" y="624" width="415.8" height="38" fill="#74d6bb"/>
+<text x="987.8" y="652" fill="#ede6d3" font-size="24" font-weight="700">46.2</text>
+<rect x="560" y="670" width="569.7" height="38" fill="#a9aecf" fill-opacity="0.55"/>
+<text x="1141.7" y="698" fill="#a9aecf" font-size="24">63.3</text>
+<text x="80" y="780" fill="#ede6d3" font-size="26" font-weight="700">ProgramBench</text>
+<text x="80" y="814" fill="#a9aecf" font-size="21">almost resolved</text>
+<rect x="560" y="754" width="211.5" height="38" fill="#74d6bb"/>
+<text x="783.5" y="782" fill="#ede6d3" font-size="24" font-weight="700">23.5</text>
+<rect x="560" y="800" width="216.9" height="38" fill="#a9aecf" fill-opacity="0.55"/>
+<text x="788.9" y="828" fill="#a9aecf" font-size="24">24.1</text>
+<text x="80" y="910" fill="#ede6d3" font-size="26" font-weight="700">Terminal-Bench Science 0.1</text>
+<rect x="560" y="884" width="191.7" height="38" fill="#74d6bb"/>
+<text x="763.7" y="912" fill="#ede6d3" font-size="24" font-weight="700">21.3</text>
+<rect x="560" y="930" width="321.3" height="38" fill="#a9aecf" fill-opacity="0.55"/>
+<text x="893.3" y="958" fill="#a9aecf" font-size="24">35.7</text>
+<text x="80" y="1050" fill="#a9aecf" font-size="21">Most rows are Amazon's own runs. FrontierSWE v2 and Terminal-Bench Science use different scoring scales; compare within a row only.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <title>Four severity scores for the same Docker Sandboxes flaw</title>
+  <rect width="1600" height="760" fill="#0b0e26"/>
+  <text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">Same bug, four scores</text>
+  <text x="80" y="122" fill="#a9aecf" font-size="24">CVSS severity for CVE-2026-136998, on a scale of 0 to 10. Longer bar means more severe.</text>
+  <g font-size="24">
+    <line x1="560" y1="170" x2="560" y2="620" stroke="#a9aecf" stroke-width="2"/>
+    <text x="80" y="226" fill="#ede6d3" font-weight="700">Researcher, first draft</text>
+    <text x="80" y="256" fill="#a9aecf" font-size="20">CVSS 3.1, attack over the network</text>
+    <rect x="560" y="200" width="837" height="50" fill="none" stroke="#a9aecf" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="1415" y="236" fill="#ede6d3" font-weight="700">9.3 Critical</text>
+
+    <text x="80" y="336" fill="#ede6d3" font-weight="700">Researcher, submitted</text>
+    <text x="80" y="366" fill="#a9aecf" font-size="20">CVSS 3.1, attack is local</text>
+    <rect x="560" y="310" width="738" height="50" fill="#ff6b6b"/>
+    <text x="1316" y="346" fill="#ede6d3" font-weight="700">8.2 High</text>
+
+    <text x="80" y="446" fill="#ede6d3" font-weight="700">Researcher</text>
+    <text x="80" y="476" fill="#a9aecf" font-size="20">CVSS 4.0</text>
+    <rect x="560" y="420" width="621" height="50" fill="#a9aecf"/>
+    <text x="1199" y="456" fill="#ede6d3" font-weight="700">6.9 Medium</text>
+
+    <text x="80" y="556" fill="#ede6d3" font-weight="700">Docker, in the CVE record</text>
+    <text x="80" y="586" fill="#a9aecf" font-size="20">CVSS 4.0</text>
+    <rect x="560" y="530" width="504" height="50" fill="#a9aecf"/>
+    <text x="1082" y="566" fill="#ede6d3" font-weight="700">5.6 Medium</text>
+  </g>
+  <text x="80" y="690" fill="#a9aecf" font-size="22">The key difference: Docker scores no knock-on impact beyond the sandbox. The researcher counts a stolen GitHub token's write access.</text>
+</svg>

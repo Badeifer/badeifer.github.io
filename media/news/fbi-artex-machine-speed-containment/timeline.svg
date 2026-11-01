@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <title>Timeline of the ARTEX attack framework, from release to the FBI's December warning</title>
+  <rect width="1600" height="1000" fill="#0b0e26"/>
+  <text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">From a GitHub project to a federal warning in five months</text>
+  <text x="80" y="122" fill="#a9aecf" font-size="24">ARTEX, an open-source AI attack framework, as described by the FBI, CISA and Microsoft. All dates 2026.</text>
+  <line x1="200" y1="190" x2="200" y2="930" stroke="#a9aecf" stroke-width="3"/>
+  <g font-size="24">
+    <circle cx="200" cy="200" r="10" fill="#a9aecf"/>
+    <text x="80" y="208" fill="#a9aecf" font-weight="700">July</text>
+    <text x="240" y="208" fill="#ede6d3">ARTEX released on GitHub as an autonomous penetration-testing tool, written in Go.</text>
+    <text x="240" y="240" fill="#a9aecf">Plugs into outside models: Claude, GPT, DeepSeek, GLM, Grok, Kimi. 1,500 to 2,000 stars in 10 weeks.</text>
+
+    <circle cx="200" cy="300" r="10" fill="#a9aecf"/>
+    <text x="80" y="308" fill="#a9aecf" font-weight="700">August</text>
+    <text x="240" y="308" fill="#ede6d3">Earliest malicious use the FBI has traced.</text>
+    <text x="240" y="340" fill="#a9aecf">Later campaigns hit South Korean finance (about 67,000 people's data) and ConnectWise backup customers.</text>
+
+    <circle cx="200" cy="400" r="10" fill="#a9aecf"/>
+    <text x="80" y="408" fill="#a9aecf" font-weight="700">8 Oct</text>
+    <text x="240" y="408" fill="#ede6d3">Developer pulls the repository after reports of abuse.</text>
+    <text x="240" y="440" fill="#a9aecf">Forks, mirrors and a paid "ARTEX PRO" keep it in circulation.</text>
+
+    <circle cx="200" cy="500" r="10" fill="#a9aecf"/>
+    <text x="80" y="508" fill="#a9aecf" font-weight="700">21 Oct</text>
+    <text x="240" y="508" fill="#ede6d3">Microsoft ties ARTEX to sign-in attempts at more than 2,250 cloud tenants.</text>
+    <text x="240" y="540" fill="#a9aecf">Some intrusions went from first targeting to privileged access in under three hours.</text>
+
+    <circle cx="200" cy="600" r="10" fill="#a9aecf"/>
+    <text x="80" y="608" fill="#a9aecf" font-weight="700">13 Nov</text>
+    <text x="240" y="608" fill="#ede6d3">FBI FLASH on ARTEX: tactics, indicators, over 1,600 exposed consoles.</text>
+    <text x="240" y="640" fill="#a9aecf">Lists outbound calls to model APIs as something to investigate alongside other signs.</text>
+
+    <circle cx="200" cy="700" r="10" fill="#a9aecf"/>
+    <text x="80" y="708" fill="#a9aecf" font-weight="700">30 Nov</text>
+    <text x="240" y="708" fill="#ede6d3">CISA: "numerous" incidents at US agencies and critical infrastructure.</text>
+    <text x="240" y="740" fill="#a9aecf">Names five frameworks: ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI. Gives no count.</text>
+
+    <circle cx="200" cy="820" r="14" fill="#ff6b6b"/>
+    <text x="80" y="828" fill="#ff6b6b" font-weight="700">5 Dec</text>
+    <text x="240" y="828" fill="#ff6b6b" font-weight="700">FBI public service announcement widens the warning to the whole class of tools.</text>
+    <text x="240" y="860" fill="#a9aecf">Adds law enforcement as a target, 102 IP addresses, and new advice:</text>
+    <text x="240" y="892" fill="#ede6d3">set core containment to run automatically, without waiting for a person.</text>
+  </g>
+  <text x="80" y="970" fill="#a9aecf" font-size="20">Sources: FBI FLASH-20261113-001, FBI PSA I-120526-PSA, CISA alert of 30 Nov 2026, Microsoft via the FBI. Chart: The Dispatch.</text>
+</svg>

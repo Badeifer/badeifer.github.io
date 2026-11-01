@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <rect width="1600" height="900" fill="#0b0e26"/>
+  <text x="80" y="90" fill="#ede6d3" font-size="44" font-weight="700">Two F5 flaws, both exploited before a fix</text>
+  <text x="80" y="138" fill="#a9aecf" font-size="26">Disclosed by F5 and added to CISA's exploited list on 9 December 2026</text>
+  <g font-size="26">
+    <rect x="80" y="190" width="700" height="640" rx="14" fill="none" stroke="#ff6b6b" stroke-width="3"/>
+    <text x="120" y="250" fill="#ff6b6b" font-size="34" font-weight="700">BIG-IP APM</text>
+    <text x="120" y="290" fill="#a9aecf">CVE-2026-145717 · eval injection</text>
+    <text x="120" y="360" fill="#a9aecf" font-size="22">WHO CAN ATTACK</text>
+    <text x="120" y="396" fill="#ede6d3">Anyone who can reach it. No login.</text>
+    <text x="120" y="460" fill="#a9aecf" font-size="22">WHEN IT APPLIES</text>
+    <text x="120" y="496" fill="#ede6d3">APM provisioned + a VDI profile set up</text>
+    <text x="120" y="560" fill="#a9aecf" font-size="22">WHAT THE ATTACKER GETS</text>
+    <text x="120" y="596" fill="#ede6d3">Their code running in the traffic engine</text>
+    <text x="120" y="660" fill="#a9aecf" font-size="22">SEVERITY (CVSS 3.1 / 4.0)</text>
+    <text x="120" y="700" fill="#ff6b6b" font-size="40" font-weight="700">9.8 / 9.3</text>
+    <text x="120" y="780" fill="#ede6d3">US agency deadline: 12 December</text>
+
+    <rect x="820" y="190" width="700" height="640" rx="14" fill="none" stroke="#a9aecf" stroke-width="2"/>
+    <text x="860" y="250" fill="#ede6d3" font-size="34" font-weight="700">AI Guardrails and Red Team</text>
+    <text x="860" y="290" fill="#a9aecf">CVE-2026-144435 · request forgery</text>
+    <text x="860" y="360" fill="#a9aecf" font-size="22">WHO CAN ATTACK</text>
+    <text x="860" y="396" fill="#ede6d3">A logged-in, high-level admin</text>
+    <text x="860" y="460" fill="#a9aecf" font-size="22">WHEN IT APPLIES</text>
+    <text x="860" y="496" fill="#ede6d3">A non-default private-URL setting is on</text>
+    <text x="860" y="560" fill="#a9aecf" font-size="22">WHAT THE ATTACKER GETS</text>
+    <text x="860" y="596" fill="#ede6d3">Requests to web services on the local network</text>
+    <text x="860" y="660" fill="#a9aecf" font-size="22">SEVERITY (CVSS 3.1 / 4.0)</text>
+    <text x="860" y="700" fill="#ede6d3" font-size="40" font-weight="700">6.5 / 8.5</text>
+    <text x="860" y="780" fill="#ede6d3">US agency deadline: 23 December</text>
+  </g>
+  <text x="80" y="874" fill="#a9aecf" font-size="20">Sources: F5 CVE records, NVD, CISA Known Exploited Vulnerabilities catalog</text>
+</svg>

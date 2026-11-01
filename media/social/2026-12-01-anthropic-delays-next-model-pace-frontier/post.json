@@ -1,0 +1,6 @@
+{
+ "title": "Anthropic delayed its next model and asked Congress for a brake",
+ "short": "Anthropic delayed its next frontier model to January.\nThen it asked Congress for a law that could stop it.\nFull story: https://badeifer.github.io/news/anthropic-delays-next-model-pace-frontier/\n#AI #Anthropic #OpenAI #AIpolicy",
+ "x": "Anthropic delayed its next frontier model to January and asked Congress for regulators who can block releases and internal training. OpenAI asked for no law. https://badeifer.github.io/news/anthropic-delays-next-model-pace-frontier/",
+ "linkedin": "Anthropic has delayed pretraining of its next frontier model from November to January, at least six weeks, and Dario Amodei is asking Congress for a law that lets regulators block releases and internal training runs. OpenAI answered the same day with shared standards among developers, not a law.\n\nIf you build on Claude, current models and APIs are unchanged. The practical advice from analysts: keep workloads easy to move between models. https://badeifer.github.io/news/anthropic-delays-next-model-pace-frontier/"
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attackers are turning exposed Vite dev servers into Havoc backdoors, a month after the fix | The Dispatch</title>
+<meta name="description" content="A critical Vite flaw patched on 10 November is now being exploited to steal AI and cloud keys and plant a Havoc implant. Here is who is exposed, how the attack runs, and the checks that take ten minutes.">
+<link rel="canonical" href="https://badeifer.github.io/news/vite-dev-server-havoc-kev/">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-13">
+<meta property="og:site_name" content="Bade&#39;s Mod Shop">
+<meta property="og:title" content="Attackers are turning exposed Vite dev servers into Havoc backdoors, a month after the fix">
+<meta property="og:description" content="A critical Vite flaw patched on 10 November is now being exploited to steal AI and cloud keys and plant a Havoc implant. Here is who is exposed, how the attack runs, and the checks that take ten minutes.">
+<meta property="og:url" content="https://badeifer.github.io/news/vite-dev-server-havoc-kev/">
+<meta property="og:image" content="https://badeifer.github.io/media/og/news-vite-dev-server-havoc-kev.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Attackers are turning exposed Vite dev servers into Havoc backdoors, a month after the fix: A critical Vite flaw patched on 10 November is now being exploited to steal AI and cloud keys and plant a Havoc implant. Here is who is exposed, how the attack runs, and the checks that take ten minutes.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Attackers are turning exposed Vite dev servers into Havoc backdoors, a month after the fix">
+<meta name="twitter:description" content="A critical Vite flaw patched on 10 November is now being exploited to steal AI and cloud keys and plant a Havoc implant. Here is who is exposed, how the attack runs, and the checks that take ten minutes.">
+<meta name="twitter:image" content="https://badeifer.github.io/media/og/news-vite-dev-server-havoc-kev.jpg">
+<meta name="theme-color" content="#141833">
+<link rel="icon" href="../../assets/avatar.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../media/avatar-512.png">
+<link rel="preload" href="../../assets/fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Attackers are turning exposed Vite dev servers into Havoc backdoors, a month after the fix","description":"A critical Vite flaw patched on 10 November is now being exploited to steal AI and cloud keys and plant a Havoc implant. Here is who is exposed, how the attack runs, and the checks that take ten minutes.","datePublished":"2026-12-13","dateModified":"2026-12-13","url":"https://badeifer.github.io/news/vite-dev-server-havoc-kev/","image":"https://badeifer.github.io/media/og/news-vite-dev-server-havoc-kev.jpg","author":{"@type":"Organization","name":"Bade's Mod Shop","url":"https://badeifer.github.io/"},"publisher":{"@type":"Organization","name":"Bade's Mod Shop","logo":{"@type":"ImageObject","url":"https://badeifer.github.io/media/avatar-512.png"}},"keywords":"Vite, CVE-2026-140097, GHSA-p4f5-76q4-ffq7, CISA KEV, Unit 42, VulnCheck, Havoc, dev server, JavaScript, supply chain, secrets","video":{"@type":"VideoObject","name":"Attackers are turning exposed Vite dev servers into Havoc backdoors, a month after the fix","description":"A critical Vite flaw patched on 10 November is now being exploited to steal AI and cloud keys and plant a Havoc implant. Here is who is exposed, how the attack runs, and the checks that take ten minutes.","uploadDate":"2026-12-13","contentUrl":"https://badeifer.github.io/media/news/vite-dev-server-havoc-kev/video.mp4","thumbnailUrl":["https://badeifer.github.io/media/news/vite-dev-server-havoc-kev/video-poster.jpg"],"duration":"PT1M21S"}}</script>
+<script>try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme');document.documentElement.dataset.theme=t==='day'?'day':'night'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="mark" href="../../"><img src="../../assets/avatar.svg" alt="" width="40" height="40">Bade&#39;s Mod Shop</a>
+  <nav class="nav" aria-label="Sections"><a href="../../news/">News</a><a href="../../#edge">Widgets</a><a href="../../#streamdeck">Stream Deck keys</a><a href="../../#skills">Skills</a><a href="../../#plugins">Plugins</a><a href="../../#claude">Claude mods</a><a href="../../#obsidian">Obsidian</a><a href="../../#toolbox">Toolbox</a><a href="../../#support">Support</a></nav>
+  <div class="theme" role="group" aria-label="Colour mode">
+    <button type="button" data-mode="night" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>Night</button>
+    <button type="button" data-mode="day" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path stroke="currentColor" stroke-width="2.2" stroke-linecap="square" d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>Day</button>
+  </div>
+</header>
+<main id="main" class="article t-cyber">
+  <p class="crumb"><a href="../../news/">The Dispatch</a></p>
+  <header class="article-head">
+    <h1>Attackers are turning exposed Vite dev servers into Havoc backdoors, a month after the fix</h1>
+    <p class="article-dek">A critical Vite flaw patched on 10 November is now being exploited to steal AI and cloud keys and plant a Havoc implant. Here is who is exposed, how the attack runs, and the checks that take ten minutes.</p>
+    <p class="story-meta"><span class="topic t-cyber">Cyber</span><time datetime="2026-12-13">December 13, 2026</time><span>5 min read</span></p>
+  </header>
+  <figure class="article-video">
+    <video controls playsinline preload="metadata" poster="../../media/news/vite-dev-server-havoc-kev/video-poster.jpg" aria-label="Attackers are turning exposed Vite dev servers into Havoc backdoors, a month after the fix: video summary">
+      <source src="../../media/news/vite-dev-server-havoc-kev/video.mp4" type="video/mp4">
+      <track kind="captions" src="../../media/news/vite-dev-server-havoc-kev/video.vtt" srclang="en" label="English">
+    </video>
+    <figcaption><b>1:21 video</b> The short version, captioned. The full story is below.</figcaption>
+  </figure>
+  <div class="prose"><p>If you have ever started Vite with <code>--host</code> so a phone or a teammate could see your work, this one is for you. A critical bug in the Vite development server, CVE-2026-140097, lets anyone who can reach that server read files and run code with no login, and attackers have been doing exactly that since the start of December.</p>
+<p>CISA added it to its Known Exploited Vulnerabilities catalog on 11 December, a day after Palo Alto Networks&#39; Unit 42 published a full attack chain ending in a Havoc backdoor. The fix has existed since 10 November. Production sites are not affected. Laptops, shared dev boxes and preview environments are.</p>
+<figure class="fig"><img src="../../media/news/vite-dev-server-havoc-kev/timeline.svg" alt="A timeline from 10 November to 14 December 2026. The Vite advisory and fixed releases land on 10 November. The CVE record is published on 30 November. VulnCheck sees the first attacks on 1 December. Unit 42 details the Havoc implant chain on 10 December, CISA adds the flaw to its catalog on 11 December, and the US federal fix deadline is 14 December. The period from 1 December onward is marked as exploited in the wild." loading="lazy" decoding="async"><figcaption>Three weeks between the fix and the first attacks. Sources: Vite, CISA, Unit 42, The Hacker News. Chart: The Dispatch.</figcaption></figure>
+<h2>The bug lives in a name nobody escaped</h2>
+<p>Vite builds a couple of virtual modules on the fly, with names like <code>__vite-browser-external:&lt;something&gt;</code>. The part after the colon comes straight from the request URL, and Vite pasted it into generated JavaScript without escaping it. The maintainers&#39; advisory files this under improper encoding of output and scores it 9.1 out of 10.</p>
+<p>That one oversight opens two doors. Injected imports can fetch files outside the <code>server.fs</code> allow list, the fence meant to keep the dev server from serving your whole disk. And because Vite evaluates parts of module code for <code>new Worker</code> and <code>import.meta.glob</code>, an attacker can climb out of the small sandbox Vite uses there and reach Node&#39;s built-in modules, which is a polite way of saying a shell.</p>
+<p>The catch, and the reason most developers are fine, is that the server has to be reachable. Vite listens only on localhost unless you pass <code>--host</code> or set <code>server.host</code>. A reverse proxy or tunnel in front of a dev server counts too, as Unit 42 points out.</p>
+<h2>What the attackers did once inside</h2>
+<p>Unit 42&#39;s note, dated 10 December, describes a careful operation against a Windows machine. It started with plain GET requests to the injected module paths, then a little reconnaissance and a test of outbound traffic using curl and PowerShell.</p>
+<p>Next came a Rust loader called <code>cellbudget.exe</code>, dressed as a battery management tool. It hid its encrypted payload inside a fake table of battery chemistry data, decrypted it in memory and launched a customised build of Havoc, an open-source command-and-control framework. The implant phoned home over HTTPS on requests shaped like Kubernetes API calls, then loaded a third stage into <code>dllhost.exe</code> by process hollowing. The same staging server held a kernel driver dropper and obfuscated copies of the GodPotato privilege escalation tool.</p>
+<figure class="fig"><img src="../../media/news/vite-dev-server-havoc-kev/chain.svg" alt="A five-step chain. One: an unauthenticated GET request to the injected virtual module path on a server started with --host. Two: file reads past the allow list and OS commands through import.meta.glob. Three: the cellbudget.exe Rust loader, fetched with curl, PowerShell or certutil, hiding shellcode in a fake battery table. Four: a customised Havoc Demon implant beaconing over HTTPS disguised as Kubernetes calls. Five: a DLL hollowed into dllhost.exe, plus a kernel driver dropper and GodPotato builds." loading="lazy" decoding="async"><figcaption>The chain Unit 42 recorded. Source: Unit 42. Chart: The Dispatch.</figcaption></figure>
+<p>Other attackers went for the quicker prize. VulnCheck&#39;s Patrick Garrity told The Hacker News that early payloads read environment variables, aiming at OpenAI, Anthropic and Gemini keys, Claude and Codex credential files, and AWS, GCP, Kubernetes and GitHub tokens. VulnCheck, which says it first saw exploitation on 1 December, counted more than 700 source IP addresses, mostly cloud and VPS hosts. Nobody has tied the activity to a known group.</p>
+<blockquote><p>A dev server is where your keys sit in plain text, so treat it like a front door.</p></blockquote>
+<h2>Ten minutes of checks</h2>
+<p><strong>1. Find your version.</strong> Run <code>npm ls vite</code> in each project, or check the lockfile. Fixed releases are 8.3.7, 8.2.5, 8.1.7, 7.3.8 and 6.4.6, plus vite-plus 1.5.1. Everything from 4.0.0 up to those is affected. Vite 4 and 5 get no patch, so the advisory leaves you one route: move to 6.4.6 or later. Frameworks pull Vite in under the hood, so check the resolved version, not just your <code>package.json</code>.</p>
+<p><strong>2. Find where you exposed it.</strong> Search scripts and configs for <code>--host</code>, <code>host: true</code> and <code>0.0.0.0</code>. Check dev containers, cloud workspaces, preview deployments and any tunnel you set up for a demo. If you do not need network access, remove it. If you do, put the server behind a firewall rule or an authenticated proxy. Red Hat&#39;s advice is to keep it on 127.0.0.1 and close port 5173 to the outside.</p>
+<p><strong>3. Assume the worst if it was reachable.</strong> Upgrading does not remove an implant. If a vulnerable server was reachable from the internet, Unit 42 and the Cloud Security Alliance both say to rotate every secret that machine could read and rebuild it from a clean image. That means <code>.env</code> files, cloud CLI profiles, Git tokens and your AI provider keys.</p>
+<p><strong>4. Hunt.</strong> Look in proxy or server logs for requests containing <code>/@id/__vite-</code> or <code>/@fs/</code> from outside your network. On endpoints, flag any Node process that spawns <code>cmd.exe</code>, <code>powershell.exe</code>, <code>curl.exe</code> or <code>certutil.exe</code>, and HTTPS calls to <code>/api/v1/pods</code> from machines that are not part of a Kubernetes cluster. Unit 42&#39;s note lists the network indicators.</p>
+<h2>Sources mostly agree, with two wrinkles</h2>
+<p>The advisory and patches are dated 10 November, while the CVE record was published on 30 November, which is why some reports say the flaw was exploited within a day of disclosure. Both are true, depending on which clock you use. The 700 address figure comes from VulnCheck via press reports; neither CISA nor Unit 42 has published a count of exposed or compromised servers. Red Hat also rates the bug lower, at 8.1, because it scores the attack as harder to pull off.</p>
+<h2>The bigger picture</h2>
+<p>Developer tools were built for trust: one person, one machine, a hot-reloading server that will happily serve whatever you ask. That model broke when the same machine started holding a dozen long-lived API keys for cloud accounts and coding agents. Attackers have noticed that a developer&#39;s laptop now opens more doors than many production servers, and they are reading the advisories of build tools as closely as those of firewalls. Bind to localhost by default, and keep secrets out of the environment of anything you open to a network.</p></div>
+  <section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7" rel="noopener">Vite, Remote code execution using __vite-browser-external virtual module (GHSA-p4f5-76q4-ffq7)</a></li><li><a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt" rel="noopener">Unit 42, In-the-wild exploitation of CVE-2026-140097</a></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog" rel="noopener">CISA, CISA Adds One Known Exploited Vulnerability to Catalog</a></li><li><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html" rel="noopener">The Hacker News, Hackers exploit critical Vite flaw to deploy Havoc</a></li><li><a href="https://access.redhat.com/security/cve/cve-2026-140097" rel="noopener">Red Hat, CVE-2026-140097</a></li><li><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-vite-cve-2026-140097-dev-server-exploitati/" rel="noopener">Cloud Security Alliance, Vite dev server RCE: exposed build tooling as initial access</a></li></ol></section>
+  <p class="made">Written with AI for Bade&#39;s Mod Shop. Facts are checked against the sources above on the day of publishing; if one is wrong, <a href="https://github.com/Badeifer/badeifer.github.io/issues/new">open an issue</a>.</p>
+  <p class="tags"><span>Vite</span><span>CVE-2026-140097</span><span>GHSA-p4f5-76q4-ffq7</span><span>CISA KEV</span><span>Unit 42</span><span>VulnCheck</span><span>Havoc</span><span>dev server</span><span>JavaScript</span><span>supply chain</span><span>secrets</span></p>
+  <nav class="story-nav" aria-label="More stories"><a class="next-story" href="../../news/nvidia-keeps-ownership-gpus-diverted-china/"><span>Newer</span>Nvidia admits its chips reached China and will now keep owning the GPUs it ships abroad</a><a class="next-story" href="../../news/anthropic-model-7-risk-ratings/"><span>Older</span>Anthropic says its unreleased Model 7 speeds up AI research and is harder to audit</a></nav>
+</main>
+<footer class="foot">
+  <p>Bade&#39;s Mod Shop, 2026. Updates and issues on <a href="https://github.com/Badeifer">GitHub</a>. Stuck? <a href="../../#help">Get help</a>.</p>
+  <p class="fine">Privacy: no cookies, no analytics, nothing loaded from other sites. Your Night or Day choice is saved in your own browser. The site is hosted on GitHub Pages, which keeps standard server logs under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+  <p class="fine">Corsair, iCUE, Xeneon, Elgato, Stream Deck, NVIDIA, Obsidian and Claude are trademarks of their owners. These are independent projects, not made by or endorsed by them.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

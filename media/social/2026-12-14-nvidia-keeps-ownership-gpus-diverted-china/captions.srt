@@ -1,0 +1,172 @@
+1
+00:00:00,250 --> 00:00:02,775
+Nvidia admits its chips reached China.
+
+2
+00:00:02,815 --> 00:00:04,280
+Now it will keep owning
+
+3
+00:00:04,080 --> 00:00:06,212
+the newest systems it ships abroad.
+
+4
+00:00:06,912 --> 00:00:09,549
+Prosecutors allege about two point
+
+5
+00:00:09,349 --> 00:00:11,743
+five billion dollars of servers
+
+6
+00:00:11,543 --> 00:00:13,775
+with Nvidia GPUs went to China.
+
+7
+00:00:13,815 --> 00:00:15,542
+Nothing is proven in court.
+
+8
+00:00:16,092 --> 00:00:18,002
+Orders went through a pass-through
+
+9
+00:00:17,802 --> 00:00:19,255
+company to hide the buyers.
+
+10
+00:00:19,295 --> 00:00:21,634
+Inspectors saw non-working replicas.
+
+11
+00:00:21,674 --> 00:00:23,558
+The real machines had already shipped.
+
+12
+00:00:24,108 --> 00:00:25,821
+Huang resigned in November,
+
+13
+00:00:25,621 --> 00:00:26,520
+then returned.
+
+14
+00:00:26,560 --> 00:00:28,389
+December brought new charges,
+
+15
+00:00:28,189 --> 00:00:29,668
+a classified hearing,
+
+16
+00:00:29,468 --> 00:00:30,541
+and a Senate bill.
+
+17
+00:00:31,091 --> 00:00:32,304
+For that hearing,
+
+18
+00:00:32,104 --> 00:00:33,975
+Huang finally conceded the chips
+
+19
+00:00:33,775 --> 00:00:36,062
+got through, and called it regrettable.
+
+20
+00:00:36,612 --> 00:00:38,300
+Nvidia's fix is to stay
+
+21
+00:00:38,100 --> 00:00:38,962
+the owner.
+
+22
+00:00:39,002 --> 00:00:41,245
+Smaller clouds abroad will operate
+
+23
+00:00:41,045 --> 00:00:43,288
+its newest systems like tenants,
+
+24
+00:00:43,088 --> 00:00:44,446
+never holding title.
+
+25
+00:00:44,996 --> 00:00:47,606
+Providers must accept inspections,
+
+26
+00:00:47,406 --> 00:00:49,578
+run Nvidia software that checks
+
+27
+00:00:49,378 --> 00:00:51,841
+each GPU, and name their customers.
+
+28
+00:00:51,881 --> 00:00:53,853
+It starts now with Vera Rubin.
+
+29
+00:00:54,403 --> 00:00:56,598
+Renters abroad face more questions
+
+30
+00:00:56,398 --> 00:00:57,595
+about who they are.
+
+31
+00:00:57,635 --> 00:00:59,905
+Financing gets more complicated.
+
+32
+00:00:59,945 --> 00:01:01,533
+And renting access for a
+
+33
+00:01:01,333 --> 00:01:02,987
+buyer in China stays a gap.
+
+34
+00:01:03,537 --> 00:01:05,590
+A nonprofit calls Megaspeed the
+
+35
+00:01:05,390 --> 00:01:06,583
+tip of the iceberg.
+
+36
+00:01:06,623 --> 00:01:08,268
+It flagged four point six
+
+37
+00:01:08,068 --> 00:01:10,472
+billion dollars of Nvidia imports,
+
+38
+00:01:10,272 --> 00:01:12,812
+without claiming that sum reached China.
+
+39
+00:01:13,362 --> 00:01:14,710
+Chips used to be shipped
+
+40
+00:01:14,510 --> 00:01:15,399
+and forgotten.
+
+41
+00:01:15,439 --> 00:01:17,407
+Now the biggest AI chipmaker
+
+42
+00:01:17,207 --> 00:01:19,028
+wants to stay the landlord.
+
+43
+00:01:19,068 --> 00:01:20,838
+Full story on The Dispatch.
+

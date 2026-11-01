@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <title>Which certificate chains Chrome will reject from 15 March 2027</title>
+  <rect width="1600" height="760" fill="#0b0e26"/>
+  <text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">It is the CA's key that counts, not yours</text>
+  <text x="80" y="122" fill="#a9aecf" font-size="24">Chrome checks every CA certificate above your site. One P-256 CA key anywhere in the chain fails it.</text>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#a9aecf"/></marker>
+  </defs>
+  <g font-size="24" text-anchor="middle">
+    <text x="300" y="190" fill="#ede6d3" font-weight="700">Chain A</text>
+    <text x="800" y="190" fill="#ede6d3" font-weight="700">Chain B</text>
+    <text x="1300" y="190" fill="#ede6d3" font-weight="700">Chain C</text>
+
+    <rect x="150" y="220" width="300" height="90" rx="12" fill="none" stroke="#a9aecf" stroke-width="3"/>
+    <text x="300" y="258" fill="#ede6d3">Root CA</text><text x="300" y="290" fill="#a9aecf">P-384</text>
+    <rect x="150" y="370" width="300" height="90" rx="12" fill="none" stroke="#ff6b6b" stroke-width="4"/>
+    <text x="300" y="408" fill="#ede6d3">Intermediate CA</text><text x="300" y="440" fill="#ff6b6b" font-weight="700">P-256</text>
+    <rect x="150" y="520" width="300" height="90" rx="12" fill="none" stroke="#a9aecf" stroke-width="3"/>
+    <text x="300" y="558" fill="#ede6d3">Your site</text><text x="300" y="590" fill="#a9aecf">any key</text>
+    <line x1="300" y1="310" x2="300" y2="362" stroke="#a9aecf" stroke-width="3" marker-end="url(#a)"/>
+    <line x1="300" y1="460" x2="300" y2="512" stroke="#a9aecf" stroke-width="3" marker-end="url(#a)"/>
+    <text x="300" y="670" fill="#ff6b6b" font-size="30" font-weight="700">Rejected</text>
+
+    <rect x="650" y="220" width="300" height="90" rx="12" fill="none" stroke="#a9aecf" stroke-width="3"/>
+    <text x="800" y="258" fill="#ede6d3">Root CA</text><text x="800" y="290" fill="#a9aecf">RSA 4096</text>
+    <rect x="650" y="370" width="300" height="90" rx="12" fill="none" stroke="#a9aecf" stroke-width="3"/>
+    <text x="800" y="408" fill="#ede6d3">Intermediate CA</text><text x="800" y="440" fill="#a9aecf">P-384</text>
+    <rect x="650" y="520" width="300" height="90" rx="12" fill="none" stroke="#a9aecf" stroke-width="3"/>
+    <text x="800" y="558" fill="#ede6d3">Your site</text><text x="800" y="590" fill="#a9aecf">P-256</text>
+    <line x1="800" y1="310" x2="800" y2="362" stroke="#a9aecf" stroke-width="3" marker-end="url(#a)"/>
+    <line x1="800" y1="460" x2="800" y2="512" stroke="#a9aecf" stroke-width="3" marker-end="url(#a)"/>
+    <text x="800" y="670" fill="#ede6d3" font-size="30" font-weight="700">Accepted, for now</text>
+    <text x="800" y="706" fill="#a9aecf">Chrome may restrict leaf keys later</text>
+
+    <rect x="1150" y="220" width="300" height="90" rx="12" fill="none" stroke="#ff6b6b" stroke-width="4"/>
+    <text x="1300" y="258" fill="#ede6d3">Root CA</text><text x="1300" y="290" fill="#ff6b6b" font-weight="700">P-256</text>
+    <rect x="1150" y="370" width="300" height="90" rx="12" fill="none" stroke="#a9aecf" stroke-width="3"/>
+    <text x="1300" y="408" fill="#ede6d3">Intermediate CA</text><text x="1300" y="440" fill="#a9aecf">P-384</text>
+    <rect x="1150" y="520" width="300" height="90" rx="12" fill="none" stroke="#a9aecf" stroke-width="3"/>
+    <text x="1300" y="558" fill="#ede6d3">Your site</text><text x="1300" y="590" fill="#a9aecf">RSA 2048</text>
+    <line x1="1300" y1="310" x2="1300" y2="362" stroke="#a9aecf" stroke-width="3" marker-end="url(#a)"/>
+    <line x1="1300" y1="460" x2="1300" y2="512" stroke="#a9aecf" stroke-width="3" marker-end="url(#a)"/>
+    <text x="1300" y="670" fill="#ff6b6b" font-size="30" font-weight="700">Rejected</text>
+  </g>
+</svg>

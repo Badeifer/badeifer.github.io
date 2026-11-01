@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <rect width="1600" height="820" fill="#0b0e26"/>
+  <text x="80" y="90" fill="#ede6d3" font-size="44" font-weight="700">Anthropic's two risk ratings, before and after Model 7</text>
+  <text x="80" y="140" fill="#a9aecf" font-size="26">Catastrophic-risk designations from the August 2026 Risk Report and the two updates of 10 December 2026.</text>
+  <g font-size="26">
+    <text x="80" y="250" fill="#a9aecf" font-weight="700">THREAT</text>
+    <text x="620" y="250" fill="#a9aecf" font-weight="700">AUGUST 2026</text>
+    <text x="1100" y="250" fill="#a9aecf" font-weight="700">10 DECEMBER 2026</text>
+    <line x1="80" y1="275" x2="1520" y2="275" stroke="#a9aecf" stroke-width="2" opacity="0.5"/>
+
+    <text x="80" y="355" fill="#ede6d3" font-weight="700" font-size="32">Misalignment</text>
+    <text x="80" y="395" fill="#a9aecf" font-size="22">A model pursuing goals nobody intended</text>
+    <rect x="620" y="320" width="300" height="64" rx="10" fill="none" stroke="#a9aecf" stroke-width="2"/>
+    <text x="770" y="362" fill="#ede6d3" text-anchor="middle" font-size="30">Very low</text>
+    <text x="620" y="420" fill="#a9aecf" font-size="20">Published as "low" for a safety margin;</text>
+    <text x="620" y="446" fill="#a9aecf" font-size="20">Anthropic now says very low was right</text>
+    <text x="1000" y="362" fill="#e8b64c" font-size="40" text-anchor="middle">&#8594;</text>
+    <rect x="1100" y="320" width="300" height="64" rx="10" fill="#e8b64c"/>
+    <text x="1250" y="362" fill="#0b0e26" text-anchor="middle" font-size="30" font-weight="700">Low</text>
+    <text x="1100" y="420" fill="#a9aecf" font-size="20">Evidence no longer supports very low</text>
+
+    <line x1="80" y1="500" x2="1520" y2="500" stroke="#a9aecf" stroke-width="1" opacity="0.3"/>
+
+    <text x="80" y="580" fill="#ede6d3" font-weight="700" font-size="32">Automated AI R&amp;D</text>
+    <text x="80" y="620" fill="#a9aecf" font-size="22">AI speeding up the making of AI</text>
+    <rect x="620" y="545" width="300" height="64" rx="10" fill="none" stroke="#a9aecf" stroke-width="2"/>
+    <text x="770" y="587" fill="#ede6d3" text-anchor="middle" font-size="30">Low</text>
+    <text x="1000" y="587" fill="#e8b64c" font-size="40" text-anchor="middle">&#8594;</text>
+    <rect x="1100" y="545" width="300" height="64" rx="10" fill="#e8b64c"/>
+    <text x="1250" y="587" fill="#0b0e26" text-anchor="middle" font-size="30" font-weight="700">Uncertain</text>
+    <text x="1100" y="645" fill="#a9aecf" font-size="20">Model 7 crosses the RSP threshold;</text>
+    <text x="1100" y="671" fill="#a9aecf" font-size="20">"medium" or "high" called an overstatement</text>
+  </g>
+  <text x="80" y="770" fill="#a9aecf" font-size="22">Source: Anthropic, Alignment Risk Update and AI R&amp;D Risk Update, December 2026.</text>
+</svg>

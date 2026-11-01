@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <rect width="1600" height="900" fill="#0b0e26"/>
+  <text x="80" y="90" fill="#ede6d3" font-size="44" font-weight="700">The bend in the line: Anthropic's capability index</text>
+  <text x="80" y="140" fill="#a9aecf" font-size="26">Fitted trend of the Anthropic Epoch Capabilities Index (AECI) across Claude models, simplified.</text>
+  <text x="80" y="176" fill="#a9aecf" font-size="26">Individual model scores are left out; lines show the slopes Anthropic reports.</text>
+  <!-- axes: x from Apr 2024 (x=200) to Dec 2026 (x=1480); 32 months => 40 px/month. y: 120 at 760, 200 at 280 => 6 px/pt -->
+  <g stroke="#a9aecf" stroke-width="2">
+    <line x1="200" y1="760" x2="1500" y2="760"/>
+    <line x1="200" y1="260" x2="200" y2="760"/>
+  </g>
+  <g fill="#a9aecf" font-size="22">
+    <text x="185" y="768" text-anchor="end">120</text>
+    <text x="185" y="648" text-anchor="end">140</text>
+    <text x="185" y="528" text-anchor="end">160</text>
+    <text x="185" y="408" text-anchor="end">180</text>
+    <text x="185" y="288" text-anchor="end">200</text>
+    <text x="200" y="800" text-anchor="middle">Apr 2024</text>
+    <text x="680" y="800" text-anchor="middle">Apr 2025</text>
+    <text x="920" y="800" text-anchor="middle">Oct 2025</text>
+    <text x="1160" y="800" text-anchor="middle">Apr 2026</text>
+    <text x="1440" y="800" text-anchor="middle">Nov 2026</text>
+    <text x="840" y="845" text-anchor="middle">Internal release date</text>
+    <text x="110" y="520" text-anchor="middle" transform="rotate(-90 110 520)">AECI score</text>
+  </g>
+  <g stroke="#a9aecf" stroke-width="1" opacity="0.2">
+    <line x1="200" y1="640" x2="1500" y2="640"/>
+    <line x1="200" y1="520" x2="1500" y2="520"/>
+    <line x1="200" y1="400" x2="1500" y2="400"/>
+    <line x1="200" y1="280" x2="1500" y2="280"/>
+  </g>
+  <!-- before: Apr24 (200, 124 => 736) to Oct25 (920, 124+22.5=146.5 => 601) -->
+  <line x1="200" y1="736" x2="920" y2="601" stroke="#ede6d3" stroke-width="5"/>
+  <!-- historical continuation to Nov26: +13 months at 15/yr = +16.25 => 162.75 => 503 -->
+  <line x1="920" y1="601" x2="1440" y2="503" stroke="#a9aecf" stroke-width="3" stroke-dasharray="12 10"/>
+  <!-- after: 32.6/yr for 13 months = +35.3 => 181.8 => 389 -->
+  <line x1="920" y1="601" x2="1440" y2="389" stroke="#e8b64c" stroke-width="6"/>
+  <circle cx="920" cy="601" r="10" fill="#e8b64c"/>
+  <text x="935" y="645" fill="#ede6d3" font-size="22">Break, about Oct 2025</text>
+  <text x="400" y="610" fill="#ede6d3" font-size="26" font-weight="700">About 15 points a year</text>
+  <text x="1110" y="440" fill="#e8b64c" font-size="26" font-weight="700" text-anchor="end">About 33 points a year</text>
+  <text x="1460" y="380" fill="#e8b64c" font-size="22">Model 7</text>
+  <text x="1460" y="510" fill="#a9aecf" font-size="22">Old pace</text>
+  <rect x="980" y="680" width="500" height="58" rx="8" fill="#0b0e26" stroke="#e8b64c" stroke-width="2"/>
+  <text x="1230" y="718" fill="#ede6d3" font-size="24" text-anchor="middle">Slope up 2.17 times (range 1.74 to 2.67)</text>
+  <text x="80" y="885" fill="#a9aecf" font-size="20">Source: Anthropic, AI R&amp;D Risk Update, December 2026, figure 2.1.1.A. Chart: The Dispatch.</text>
+</svg>

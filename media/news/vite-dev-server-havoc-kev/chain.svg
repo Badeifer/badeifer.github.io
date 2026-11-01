@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <rect width="1600" height="1000" fill="#0b0e26"/>
+  <text x="80" y="90" fill="#ede6d3" font-size="44" font-weight="700">From one GET request to a kernel driver</text>
+  <text x="80" y="140" fill="#a9aecf" font-size="26">The attack chain Unit 42 recorded against an exposed Vite dev server on Windows.</text>
+  <g font-size="24">
+    <rect x="80" y="190" width="1440" height="110" rx="12" fill="none" stroke="#ff6b6b" stroke-width="3"/>
+    <text x="110" y="235" fill="#ff6b6b" font-weight="700">1  Unauthenticated request</text>
+    <text x="110" y="275" fill="#ede6d3">GET /@id/__vite-browser-external:&lt;injected code&gt;  to a server started with --host</text>
+
+    <text x="800" y="335" fill="#a9aecf" font-size="34" text-anchor="middle">&#8595;</text>
+    <rect x="80" y="350" width="1440" height="110" rx="12" fill="none" stroke="#a9aecf" stroke-width="2"/>
+    <text x="110" y="395" fill="#ede6d3" font-weight="700">2  Escape and execute</text>
+    <text x="110" y="435" fill="#a9aecf">Reads files past the server.fs allow list via /@fs/; runs OS commands through import.meta.glob</text>
+
+    <text x="800" y="495" fill="#a9aecf" font-size="34" text-anchor="middle">&#8595;</text>
+    <rect x="80" y="510" width="1440" height="110" rx="12" fill="none" stroke="#a9aecf" stroke-width="2"/>
+    <text x="110" y="555" fill="#ede6d3" font-weight="700">3  Stage 1 loader: cellbudget.exe</text>
+    <text x="110" y="595" fill="#a9aecf">Fetched with curl, PowerShell or certutil. Rust binary hides encrypted shellcode in a fake battery data table</text>
+
+    <text x="800" y="655" fill="#a9aecf" font-size="34" text-anchor="middle">&#8595;</text>
+    <rect x="80" y="670" width="1440" height="110" rx="12" fill="none" stroke="#a9aecf" stroke-width="2"/>
+    <text x="110" y="715" fill="#ede6d3" font-weight="700">4  Stage 2: customised Havoc Demon implant</text>
+    <text x="110" y="755" fill="#a9aecf">Runs in memory, beacons over HTTPS dressed up as Kubernetes API calls to /api/v1/pods</text>
+
+    <text x="800" y="815" fill="#a9aecf" font-size="34" text-anchor="middle">&#8595;</text>
+    <rect x="80" y="830" width="1440" height="110" rx="12" fill="#ff6b6b"/>
+    <text x="110" y="875" fill="#0b0e26" font-weight="700">5  Stage 3 and persistence</text>
+    <text x="110" y="915" fill="#0b0e26">shell.dll hollowed into dllhost.exe; same server hosted a kernel driver dropper and GodPotato builds</text>
+  </g>
+  <text x="80" y="980" fill="#a9aecf" font-size="20">Source: Unit 42 threat note, 10 December 2026. Chart: The Dispatch.</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+ "title": "Exposed Vite dev servers are being turned into Havoc backdoors",
+ "short": "A Vite bug fixed on 10 November is now being used to plant backdoors and steal AI and cloud keys. Dev servers others can reach are at risk. Full story: https://badeifer.github.io/news/vite-dev-server-havoc-kev/ #Vite #CyberSecurity #JavaScript #WebDev",
+ "x": "A critical Vite dev server flaw, fixed on 10 November, is now exploited to steal AI and cloud keys and plant a Havoc implant. Production sites are fine. Exposed dev boxes are not. https://badeifer.github.io/news/vite-dev-server-havoc-kev/",
+ "linkedin": "A critical flaw in the Vite development server, CVE-2026-140097, lets anyone who can reach it read files and run code with no login. The fix shipped on 10 November. Attacks began on 1 December, and CISA added it to its exploited list on 11 December.\n\nProduction sites are not affected. Dev servers started with --host, previews and tunnels are. Check your resolved Vite version, cut network access you do not need, and rotate secrets on any machine that was reachable. https://badeifer.github.io/news/vite-dev-server-havoc-kev/"
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <title>Exploit attempts on AI software and time to first contact, from AWS MadPot</title>
+  <rect width="1600" height="760" fill="#0b0e26"/>
+  <text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">More attempts, sooner</text>
+  <text x="80" y="122" fill="#a9aecf" font-size="24">Two measures from AWS's MadPot decoy network. These are attempts against sensors, not confirmed breaches.</text>
+
+  <text x="80" y="200" fill="#ede6d3" font-size="28" font-weight="700">Attempts to exploit known flaws in AI software, per quarter</text>
+  <g font-size="24">
+    <text x="80" y="268" fill="#ede6d3" font-weight="700">Q1 2026</text>
+    <rect x="300" y="240" width="110" height="44" fill="#a9aecf"/>
+    <text x="428" y="272" fill="#ede6d3">about 0.7 million</text>
+    <text x="80" y="342" fill="#ede6d3" font-weight="700">Q3 2026</text>
+    <rect x="300" y="314" width="1000" height="44" fill="#e8b64c"/>
+    <text x="1318" y="346" fill="#ede6d3" font-weight="700">6.2 million</text>
+    <text x="80" y="398" fill="#a9aecf" font-size="22">Up about 800%. Other technologies MadPot tracks rose about 80% over the same period.</text>
+  </g>
+
+  <text x="80" y="480" fill="#ede6d3" font-size="28" font-weight="700">Median time before a new AI decoy gets its first exploit attempt</text>
+  <g font-size="24">
+    <text x="80" y="548" fill="#ede6d3" font-weight="700">2024</text>
+    <rect x="300" y="520" width="1000" height="44" fill="#a9aecf"/>
+    <text x="1318" y="552" fill="#ede6d3">19.5 hours</text>
+    <text x="80" y="622" fill="#ede6d3" font-weight="700">2026</text>
+    <rect x="300" y="594" width="92" height="44" fill="#e8b64c"/>
+    <text x="410" y="626" fill="#ede6d3" font-weight="700">107 minutes</text>
+    <text x="80" y="678" fill="#a9aecf" font-size="22">Fastest in 2026: 87 seconds after a sensor went live.</text>
+  </g>
+  <text x="80" y="736" fill="#a9aecf" font-size="18">Source: AWS, MadPot findings, 3 December 2026. Bars drawn to scale within each chart. Chart: The Dispatch.</text>
+</svg>

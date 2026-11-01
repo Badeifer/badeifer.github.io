@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+<rect width="1600" height="760" fill="#0b0e26"/>
+<text x="80" y="90" fill="#ede6d3" font-size="44" font-weight="700">Fugu Max got cheaper in three months</text>
+<text x="80" y="140" fill="#a9aecf" font-size="26">API list price in US dollars per million tokens. Fugu Max (September 2026) vs Fugu Max v2 (15 December 2026).</text>
+<text x="80" y="280" fill="#ede6d3" font-size="30" font-weight="700">Input tokens</text>
+<text x="80" y="318" fill="#a9aecf" font-size="22">halved</text>
+<text x="460" y="254" fill="#a9aecf" font-size="22" text-anchor="end">Fugu Max</text>
+<rect x="480" y="218" width="302" height="56" rx="6" fill="#a9aecf" fill-opacity="0.45"/>
+<text x="798" y="256" fill="#ede6d3" font-size="28" font-weight="700">$2.00</text>
+<text x="460" y="338" fill="#a9aecf" font-size="22" text-anchor="end">Fugu Max v2</text>
+<rect x="480" y="302" width="151" height="56" rx="6" fill="#74d6bb" fill-opacity="1"/>
+<text x="647" y="340" fill="#ede6d3" font-size="28" font-weight="700">$1.00</text>
+<text x="80" y="510" fill="#ede6d3" font-size="30" font-weight="700">Output tokens</text>
+<text x="80" y="548" fill="#a9aecf" font-size="22">down 25%</text>
+<text x="460" y="484" fill="#a9aecf" font-size="22" text-anchor="end">Fugu Max</text>
+<rect x="480" y="448" width="905" height="56" rx="6" fill="#a9aecf" fill-opacity="0.45"/>
+<text x="1401" y="486" fill="#ede6d3" font-size="28" font-weight="700">$6.00</text>
+<text x="460" y="568" fill="#a9aecf" font-size="22" text-anchor="end">Fugu Max v2</text>
+<rect x="480" y="532" width="678" height="56" rx="6" fill="#74d6bb" fill-opacity="1"/>
+<text x="1174" y="570" fill="#ede6d3" font-size="28" font-weight="700">$4.50</text>
+<text x="80" y="700" fill="#a9aecf" font-size="22">Fugu Max v2 also lists cached input at $0.10 per million tokens. Sources: Sakana AI release pages.</text>
+</svg>

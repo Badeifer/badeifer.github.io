@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <title>Effect on research output: randomized trial versus self-selected early adopters</title>
+  <rect width="1600" height="980" fill="#0b0e26"/>
+  <text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">More projects started, no clear gain in finished papers</text>
+  <text x="80" y="122" fill="#a9aecf" font-size="24">Difference from the control group after six months. Hollow bars: the confidence interval includes zero.</text>
+
+  <text x="80" y="200" fill="#ede6d3" font-size="28" font-weight="700">Empirical projects started</text>
+  <text x="80" y="250" fill="#a9aecf" font-size="22">Randomized trial</text>
+  <rect x="440" y="226" width="420" height="36" fill="#8fa2ff"/>
+  <text x="876" y="252" fill="#ede6d3" font-size="24" font-weight="700">+14%</text>
+  <text x="80" y="306" fill="#a9aecf" font-size="22">Early adopters (not randomized)</text>
+  <rect x="440" y="282" width="720" height="36" fill="#a9aecf"/>
+  <text x="1176" y="308" fill="#ede6d3" font-size="24" font-weight="700">+24%</text>
+
+  <text x="80" y="400" fill="#ede6d3" font-size="28" font-weight="700">Papers submitted or posted</text>
+  <text x="80" y="450" fill="#a9aecf" font-size="22">Randomized trial</text>
+  <rect x="442" y="428" width="116" height="32" fill="none" stroke="#8fa2ff" stroke-width="4"/>
+  <text x="576" y="452" fill="#ede6d3" font-size="24" font-weight="700">+4%, not distinguishable from zero</text>
+  <text x="80" y="506" fill="#a9aecf" font-size="22">Early adopters (not randomized)</text>
+  <rect x="440" y="482" width="810" height="36" fill="#a9aecf"/>
+  <text x="1266" y="508" fill="#ede6d3" font-size="24" font-weight="700">+27%</text>
+
+  <line x1="440" y1="180" x2="440" y2="540" stroke="#ede6d3" stroke-width="2"/>
+  <text x="440" y="572" fill="#a9aecf" font-size="20" text-anchor="middle">0%</text>
+  <text x="1340" y="572" fill="#a9aecf" font-size="20" text-anchor="middle">+30%</text>
+  <line x1="1340" y1="180" x2="1340" y2="540" stroke="#a9aecf" stroke-opacity="0.25"/>
+
+  <text x="80" y="660" fill="#ede6d3" font-size="28" font-weight="700">Paper quality, graded by Claude Opus 5.5 (standard deviations)</text>
+  <text x="80" y="710" fill="#a9aecf" font-size="22">Randomized trial</text>
+  <rect x="442" y="688" width="60" height="32" fill="none" stroke="#8fa2ff" stroke-width="4"/>
+  <text x="520" y="712" fill="#ede6d3" font-size="24" font-weight="700">+0.02 SD, not distinguishable from zero</text>
+  <text x="80" y="766" fill="#a9aecf" font-size="22">Early adopters (not randomized)</text>
+  <rect x="440" y="742" width="840" height="36" fill="#a9aecf"/>
+  <text x="1296" y="768" fill="#ede6d3" font-size="24" font-weight="700">+0.28 SD</text>
+  <line x1="440" y1="640" x2="440" y2="800" stroke="#ede6d3" stroke-width="2"/>
+  <text x="440" y="832" fill="#a9aecf" font-size="20" text-anchor="middle">0</text>
+  <text x="1340" y="832" fill="#a9aecf" font-size="20" text-anchor="middle">+0.30 SD</text>
+  <line x1="1340" y1="640" x2="1340" y2="800" stroke="#a9aecf" stroke-opacity="0.25"/>
+
+  <text x="80" y="900" fill="#a9aecf" font-size="22">Early adopters chose the tools themselves, so their gains mix the tool with the kind of researcher who picks it up.</text>
+  <text x="80" y="940" fill="#a9aecf" font-size="20">Source: Anthropic, "Can coding agents accelerate social science?", 7 December 2026. Chart: The Dispatch.</text>
+</svg>

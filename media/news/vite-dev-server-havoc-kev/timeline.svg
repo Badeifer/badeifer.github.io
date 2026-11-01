@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <rect width="1600" height="760" fill="#0b0e26"/>
+  <text x="80" y="90" fill="#ede6d3" font-size="44" font-weight="700">Vite CVE-2026-140097: three weeks of quiet, then open season</text>
+  <text x="80" y="140" fill="#a9aecf" font-size="26">Key dates, November to December 2026. Gap between the fix and first reported exploitation: 21 days.</text>
+  <line x1="120" y1="400" x2="1500" y2="400" stroke="#a9aecf" stroke-width="3"/>
+  <!-- scale: Nov 10 = 120, Dec 14 = 1500; 34 days; 40.6 px/day -->
+  <rect x="932" y="388" width="568" height="24" fill="#ff6b6b" opacity="0.35"/>
+  <text x="1280" y="445" fill="#ff6b6b" font-size="22" text-anchor="end" font-weight="700">Exploited in the wild</text>
+  <g font-size="22">
+    <circle cx="120" cy="400" r="12" fill="#ede6d3"/>
+    <line x1="120" y1="388" x2="120" y2="250" stroke="#a9aecf" stroke-width="2"/>
+    <text x="120" y="210" fill="#ede6d3" font-weight="700" font-size="26">10 Nov</text>
+    <text x="120" y="240" fill="#a9aecf">Vite advisory and fixed releases</text>
+
+    <circle cx="892" cy="400" r="12" fill="#ede6d3"/>
+    <line x1="892" y1="412" x2="892" y2="520" stroke="#a9aecf" stroke-width="2"/>
+    <text x="892" y="555" fill="#ede6d3" font-weight="700" font-size="26" text-anchor="end">30 Nov</text>
+    <text x="892" y="585" fill="#a9aecf" text-anchor="end">CVE record published</text>
+
+    <circle cx="932" cy="400" r="14" fill="#ff6b6b"/>
+    <line x1="932" y1="386" x2="932" y2="250" stroke="#ff6b6b" stroke-width="2"/>
+    <text x="932" y="210" fill="#ff6b6b" font-weight="700" font-size="26">1 Dec</text>
+    <text x="932" y="240" fill="#a9aecf">First attacks seen (VulnCheck)</text>
+
+    <circle cx="1298" cy="400" r="12" fill="#ede6d3"/>
+    <line x1="1298" y1="412" x2="1298" y2="620" stroke="#a9aecf" stroke-width="2"/>
+    <text x="1298" y="655" fill="#ede6d3" font-weight="700" font-size="26" text-anchor="end">10 Dec</text>
+    <text x="1298" y="685" fill="#a9aecf" text-anchor="end">Unit 42 details Havoc implant chain</text>
+
+    <circle cx="1338" cy="400" r="12" fill="#ede6d3"/>
+    <line x1="1338" y1="412" x2="1338" y2="520" stroke="#a9aecf" stroke-width="2"/>
+    <text x="1350" y="555" fill="#ede6d3" font-weight="700" font-size="26">11 Dec</text>
+    <text x="1350" y="585" fill="#a9aecf">CISA adds it to KEV</text>
+
+    <circle cx="1500" cy="400" r="12" fill="#ede6d3"/>
+    <line x1="1500" y1="388" x2="1500" y2="320" stroke="#a9aecf" stroke-width="2"/>
+    <text x="1500" y="280" fill="#ede6d3" font-weight="700" font-size="26" text-anchor="end">14 Dec</text>
+    <text x="1500" y="308" fill="#a9aecf" text-anchor="end">US federal fix deadline</text>
+  </g>
+  <text x="80" y="730" fill="#a9aecf" font-size="20">Sources: Vite security advisory GHSA-p4f5-76q4-ffq7, CISA, Unit 42, The Hacker News. Chart: The Dispatch.</text>
+</svg>

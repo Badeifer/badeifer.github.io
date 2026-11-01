@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <rect width="1600" height="860" fill="#0b0e26"/>
+  <text x="80" y="90" fill="#ede6d3" font-size="44" font-weight="700">Which F5 fix to install</text>
+  <text x="80" y="138" fill="#a9aecf" font-size="26">Find your branch on the left. Any one of the builds on the right closes the hole.</text>
+  <g font-size="26">
+    <text x="80" y="210" fill="#a9aecf" font-size="22">YOU RUN</text>
+    <text x="700" y="210" fill="#a9aecf" font-size="22">INSTALL ONE OF THESE ENGINEERING HOTFIXES</text>
+    <line x1="80" y1="230" x2="1520" y2="230" stroke="#a9aecf" stroke-width="1" opacity="0.5"/>
+
+    <text x="80" y="290" fill="#ede6d3" font-weight="700">BIG-IP APM 21.1.0</text>
+    <path d="M520 282 H660" stroke="#ff6b6b" stroke-width="3"/><path d="M660 282 l-14 -9 v18 z" fill="#ff6b6b"/>
+    <text x="700" y="290" fill="#ff6b6b">21.1.0.4.0.48.3</text>
+
+    <text x="80" y="390" fill="#ede6d3" font-weight="700">BIG-IP APM 17.5.0 to 17.5.1</text>
+    <path d="M520 382 H660" stroke="#ff6b6b" stroke-width="3"/><path d="M660 382 l-14 -9 v18 z" fill="#ff6b6b"/>
+    <text x="700" y="372" fill="#ff6b6b">17.5.1.11.0.177.12</text>
+    <text x="700" y="410" fill="#ff6b6b">17.5.1.10.0.104.35</text>
+
+    <text x="80" y="510" fill="#ede6d3" font-weight="700">BIG-IP APM 17.1.0 to 17.1.3</text>
+    <path d="M520 502 H660" stroke="#ff6b6b" stroke-width="3"/><path d="M660 502 l-14 -9 v18 z" fill="#ff6b6b"/>
+    <text x="700" y="492" fill="#ff6b6b">17.1.3.7.0.57.4</text>
+    <text x="700" y="530" fill="#ff6b6b">17.1.3.6.0.17.20</text>
+
+    <text x="80" y="630" fill="#ede6d3" font-weight="700">AI Guardrails / Red Team</text>
+    <text x="80" y="664" fill="#a9aecf" font-size="22">10.102.0.7 to anything before 10.160.5.1</text>
+    <path d="M520 622 H660" stroke="#ff6b6b" stroke-width="3"/><path d="M660 622 l-14 -9 v18 z" fill="#ff6b6b"/>
+    <text x="700" y="630" fill="#ff6b6b">Upgrade to 10.160.5.1</text>
+
+    <line x1="80" y1="710" x2="1520" y2="710" stroke="#a9aecf" stroke-width="1" opacity="0.5"/>
+    <text x="80" y="760" fill="#a9aecf" font-size="24">Older BIG-IP releases past end of support were not checked by F5: treat them as exposed.</text>
+    <text x="80" y="796" fill="#a9aecf" font-size="24">Patching does not undo a break-in. Check F5's indicators of compromise too.</text>
+  </g>
+  <text x="80" y="842" fill="#a9aecf" font-size="20">Source: F5 CVE records for CVE-2026-145717 and CVE-2026-144435</text>
+</svg>

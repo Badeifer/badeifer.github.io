@@ -1,0 +1,180 @@
+1
+00:00:00,250 --> 00:00:02,495
+Attackers are turning exposed Vite
+
+2
+00:00:02,295 --> 00:00:04,608
+dev servers into Havoc backdoors,
+
+3
+00:00:04,408 --> 00:00:06,313
+a month after the fix shipped.
+
+4
+00:00:07,013 --> 00:00:08,609
+The bug scores nine point
+
+5
+00:00:08,409 --> 00:00:09,340
+one out of ten.
+
+6
+00:00:09,380 --> 00:00:11,232
+Anyone who reaches the dev
+
+7
+00:00:11,032 --> 00:00:12,808
+server can read files and
+
+8
+00:00:12,608 --> 00:00:14,084
+run code, no login.
+
+9
+00:00:14,634 --> 00:00:16,304
+Production sites are fine.
+
+10
+00:00:16,344 --> 00:00:17,505
+The risk is a dev
+
+11
+00:00:17,305 --> 00:00:19,563
+server other machines can reach,
+
+12
+00:00:19,363 --> 00:00:20,729
+like a shared box or
+
+13
+00:00:20,529 --> 00:00:21,346
+a preview.
+
+14
+00:00:21,896 --> 00:00:23,687
+The fix shipped November tenth.
+
+15
+00:00:23,727 --> 00:00:25,893
+Attacks began December first,
+
+16
+00:00:25,693 --> 00:00:27,297
+and CISA listed the flaw
+
+17
+00:00:27,097 --> 00:00:29,332
+as exploited on December eleventh.
+
+18
+00:00:29,882 --> 00:00:32,064
+Unit forty-two traced one attack.
+
+19
+00:00:32,104 --> 00:00:33,378
+A web request,
+
+20
+00:00:33,178 --> 00:00:34,667
+a loader posing as a
+
+21
+00:00:34,467 --> 00:00:36,457
+battery tool, then a Havoc
+
+22
+00:00:36,257 --> 00:00:38,962
+implant disguised as Kubernetes traffic.
+
+23
+00:00:39,512 --> 00:00:42,216
+Others read environment variables,
+
+24
+00:00:42,016 --> 00:00:44,795
+hunting OpenAI, Anthropic and Gemini
+
+25
+00:00:44,595 --> 00:00:47,450
+keys, Claude and Codex credentials,
+
+26
+00:00:47,250 --> 00:00:48,512
+and cloud tokens.
+
+27
+00:00:49,062 --> 00:00:51,322
+VulnCheck counted more than seven
+
+28
+00:00:51,122 --> 00:00:53,028
+hundred source IP addresses.
+
+29
+00:00:53,068 --> 00:00:54,881
+Nobody has tied the activity
+
+30
+00:00:54,681 --> 00:00:55,822
+to a known group.
+
+31
+00:00:56,372 --> 00:00:58,059
+Check the Vite version your
+
+32
+00:00:57,859 --> 00:00:59,028
+project resolves.
+
+33
+00:00:59,068 --> 00:01:00,681
+Vite four and five need
+
+34
+00:01:00,481 --> 00:01:01,870
+a move to six point
+
+35
+00:01:01,670 --> 00:01:03,283
+four point six or later.
+
+36
+00:01:03,323 --> 00:01:04,953
+Cut network access you do
+
+37
+00:01:04,753 --> 00:01:05,430
+not need.
+
+38
+00:01:05,470 --> 00:01:07,011
+If it was reachable,
+
+39
+00:01:06,811 --> 00:01:08,211
+rotate every secret.
+
+40
+00:01:08,761 --> 00:01:10,774
+A developer laptop now opens
+
+41
+00:01:10,574 --> 00:01:13,239
+more doors than many production servers.
+
+42
+00:01:13,279 --> 00:01:15,289
+Bind to localhost by default.
+
+43
+00:01:15,839 --> 00:01:17,196
+The full story has the
+
+44
+00:01:16,996 --> 00:01:18,609
+fixed versions and what to
+
+45
+00:01:18,409 --> 00:01:19,702
+hunt for in your logs.
+

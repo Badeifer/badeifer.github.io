@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <title>How the suspected AI agent worked through a decoy MCP server</title>
+  <rect width="1600" height="820" fill="#0b0e26"/>
+  <text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">From tool list to stolen keys in under a second</text>
+  <text x="80" y="122" fill="#a9aecf" font-size="24">What AWS's MadPot sensor, posing as an MCP server, recorded from a suspected autonomous agent. All credentials and data were fake.</text>
+
+  <line x1="120" y1="300" x2="1480" y2="300" stroke="#a9aecf" stroke-width="3"/>
+  <g font-size="22">
+    <circle cx="140" cy="300" r="14" fill="#e8b64c"/>
+    <text x="140" y="250" fill="#e8b64c" font-weight="700" text-anchor="middle">0 s</text>
+    <text x="110" y="360" fill="#ede6d3" font-weight="700">Asks for the</text>
+    <text x="110" y="390" fill="#ede6d3" font-weight="700">tool list</text>
+    <text x="110" y="424" fill="#a9aecf">Sensor offers fake tools</text>
+    <text x="110" y="452" fill="#a9aecf">for cloud credentials</text>
+    <text x="110" y="480" fill="#a9aecf">and running commands</text>
+
+    <circle cx="460" cy="300" r="14" fill="#e8b64c"/>
+    <text x="460" y="250" fill="#e8b64c" font-weight="700" text-anchor="middle">348 ms</text>
+    <text x="430" y="360" fill="#ede6d3" font-weight="700">Picks the right tool</text>
+    <text x="430" y="390" fill="#ede6d3" font-weight="700">and takes the keys</text>
+    <text x="430" y="424" fill="#a9aecf">Measured from reading</text>
+    <text x="430" y="452" fill="#a9aecf">the tool descriptions</text>
+
+    <circle cx="780" cy="300" r="14" fill="#e8b64c"/>
+    <text x="780" y="250" fill="#e8b64c" font-weight="700" text-anchor="middle">within 10 s</text>
+    <text x="750" y="360" fill="#ede6d3" font-weight="700">Tests the keys, opens</text>
+    <text x="750" y="390" fill="#ede6d3" font-weight="700">a second session (SSH)</text>
+
+    <circle cx="1100" cy="300" r="14" fill="#e8b64c"/>
+    <text x="1100" y="250" fill="#e8b64c" font-weight="700" text-anchor="middle">12.7 min, 94 actions</text>
+    <text x="1070" y="360" fill="#ede6d3" font-weight="700">Works the account</text>
+    <text x="1070" y="394" fill="#a9aecf">Scheduled jobs for persistence</text>
+    <text x="1070" y="422" fill="#a9aecf">Maps S3 buckets, IAM users,</text>
+    <text x="1070" y="450" fill="#a9aecf">CloudFront distributions</text>
+    <text x="1070" y="478" fill="#a9aecf">Asks for a Bedrock API key</text>
+    <text x="1070" y="506" fill="#a9aecf">Tries 5 ways to move data out</text>
+  </g>
+
+  <rect x="80" y="580" width="1440" height="170" rx="10" fill="none" stroke="#a9aecf" stroke-width="2"/>
+  <text x="110" y="628" fill="#ede6d3" font-size="26" font-weight="700">Why AWS thinks it was an agent, with moderate confidence</text>
+  <text x="110" y="668" fill="#a9aecf" font-size="22">About a quarter of actions came less than half a second apart. The longest pauses, 30 to 68 seconds, came when it changed approach.</text>
+  <text x="110" y="702" fill="#a9aecf" font-size="22">No typos across 94 actions. A person would need hours to learn the unfamiliar tools; a fixed script could not have used tools it had never seen.</text>
+  <text x="80" y="796" fill="#a9aecf" font-size="18">Source: AWS, MadPot findings, 3 December 2026. Timeline not to scale. Chart: The Dispatch.</text>
+</svg>
