@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <rect width="1600" height="900" fill="#0b0e26"/>
+  <text x="80" y="90" fill="#ede6d3" font-size="44" font-weight="700">One faint dot, sixteen years of public pictures</text>
+  <text x="80" y="140" fill="#a9aecf" font-size="26">Archive images that show TESS TNO-2, and when its two finders found it. Above the line: surveys</text>
+  <text x="80" y="176" fill="#a9aecf" font-size="26">where it turned up. Below: the image held back as a check, and the 2026 events.</text>
+  <line x1="120" y1="470" x2="1500" y2="470" stroke="#a9aecf" stroke-width="3"/>
+  <g fill="#a9aecf" font-size="24" text-anchor="middle">
+    <line x1="120" y1="458" x2="120" y2="482" stroke="#a9aecf" stroke-width="3"/><text x="120" y="515">2010</text>
+    <line x1="440" y1="458" x2="440" y2="482" stroke="#a9aecf" stroke-width="3"/><text x="440" y="515">2014</text>
+    <line x1="840" y1="458" x2="840" y2="482" stroke="#a9aecf" stroke-width="3"/><text x="840" y="515">2019</text>
+    <line x1="1080" y1="458" x2="1080" y2="482" stroke="#a9aecf" stroke-width="3"/><text x="1080" y="515">2022</text>
+    <line x1="1160" y1="458" x2="1160" y2="482" stroke="#a9aecf" stroke-width="3"/><text x="1160" y="515">2023</text>
+    <line x1="1400" y1="458" x2="1400" y2="482" stroke="#a9aecf" stroke-width="3"/><text x="1400" y="515">2026</text>
+  </g>
+  <g font-size="24">
+    <rect x="120" y="455" width="320" height="30" rx="6" fill="#ede6d3" opacity="0.35"/>
+    <line x1="280" y1="455" x2="280" y2="300" stroke="#a9aecf" stroke-width="2"/>
+    <text x="140" y="255" fill="#ede6d3" font-weight="700">Pan-STARRS1, 2010 to 2014</text>
+    <text x="140" y="287" fill="#a9aecf">Ground survey, Hawaii</text>
+
+    <circle cx="915" cy="470" r="11" fill="#ede6d3"/>
+    <line x1="915" y1="459" x2="915" y2="300" stroke="#a9aecf" stroke-width="2"/>
+    <text x="700" y="255" fill="#ede6d3" font-weight="700">TESS, December 2019</text>
+    <text x="700" y="287" fill="#a9aecf">First detection in Claude's search</text>
+
+    <circle cx="1080" cy="470" r="11" fill="#ede6d3"/>
+    <circle cx="1160" cy="470" r="11" fill="#ede6d3"/>
+    <line x1="1120" y1="459" x2="1120" y2="380" stroke="#a9aecf" stroke-width="2"/>
+    <text x="1060" y="335" fill="#ede6d3" font-weight="700">TESS again, 2022 and 2023</text>
+    <text x="1060" y="367" fill="#a9aecf">Plus a ZTF re-detection</text>
+
+    <circle cx="912" cy="470" r="7" fill="#e8b64c"/>
+    <line x1="912" y1="535" x2="912" y2="620" stroke="#e8b64c" stroke-width="2"/>
+    <text x="560" y="660" fill="#e8b64c" font-weight="700">Subaru, 3 December 2019</text>
+    <text x="560" y="692" fill="#a9aecf">Held back from the orbit fit. The object</text>
+    <text x="560" y="724" fill="#a9aecf">sat where the orbit said it would.</text>
+
+    <circle cx="1400" cy="470" r="11" fill="#e8b64c"/>
+    <line x1="1400" y1="535" x2="1400" y2="780" stroke="#e8b64c" stroke-width="2"/>
+    <text x="1060" y="810" fill="#ede6d3" font-weight="700">November 2026</text>
+    <text x="1060" y="842" fill="#a9aecf">Claude's five-hour search; MIT preprint</text>
+    <text x="1060" y="874" fill="#a9aecf">lists the same object as TESS TNO-2</text>
+  </g>
+</svg>

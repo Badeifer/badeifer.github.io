@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F5&#39;s remote access gateway was hacked before a patch existed, and so was its AI firewall | The Dispatch</title>
+<meta name="description" content="F5 disclosed two flaws on 9 December that attackers were already using, one in the BIG-IP box many companies put in front of virtual desktops and one in its product for policing AI models. Here is who is exposed, which hotfix to install, and why patching is only half the job.">
+<link rel="canonical" href="https://badeifer.github.io/news/f5-big-ip-apm-ai-guardrails-zero-days/">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="og:site_name" content="Bade&#39;s Mod Shop">
+<meta property="og:title" content="F5&#39;s remote access gateway was hacked before a patch existed, and so was its AI firewall">
+<meta property="og:description" content="F5 disclosed two flaws on 9 December that attackers were already using, one in the BIG-IP box many companies put in front of virtual desktops and one in its product for policing AI models. Here is who is exposed, which hotfix to install, and why patching is only half the job.">
+<meta property="og:url" content="https://badeifer.github.io/news/f5-big-ip-apm-ai-guardrails-zero-days/">
+<meta property="og:image" content="https://badeifer.github.io/media/og/home.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="F5&#39;s remote access gateway was hacked before a patch existed, and so was its AI firewall: F5 disclosed two flaws on 9 December that attackers were already using, one in the BIG-IP box many companies put in front of virtual desktops and one in its product for policing AI models. Here is who is exposed, which hotfix to install, and why patching is only half the job.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="F5&#39;s remote access gateway was hacked before a patch existed, and so was its AI firewall">
+<meta name="twitter:description" content="F5 disclosed two flaws on 9 December that attackers were already using, one in the BIG-IP box many companies put in front of virtual desktops and one in its product for policing AI models. Here is who is exposed, which hotfix to install, and why patching is only half the job.">
+<meta name="twitter:image" content="https://badeifer.github.io/media/og/home.jpg">
+<meta name="theme-color" content="#141833">
+<link rel="icon" href="../../assets/avatar.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../media/avatar-512.png">
+<link rel="preload" href="../../assets/fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"F5's remote access gateway was hacked before a patch existed, and so was its AI firewall","description":"F5 disclosed two flaws on 9 December that attackers were already using, one in the BIG-IP box many companies put in front of virtual desktops and one in its product for policing AI models. Here is who is exposed, which hotfix to install, and why patching is only half the job.","datePublished":"2026-12-11","dateModified":"2026-12-11","url":"https://badeifer.github.io/news/f5-big-ip-apm-ai-guardrails-zero-days/","image":"https://badeifer.github.io/media/og/news-f5-big-ip-apm-ai-guardrails-zero-days.jpg","author":{"@type":"Organization","name":"Bade's Mod Shop","url":"https://badeifer.github.io/"},"publisher":{"@type":"Organization","name":"Bade's Mod Shop","logo":{"@type":"ImageObject","url":"https://badeifer.github.io/media/avatar-512.png"}},"keywords":"F5, BIG-IP, BIG-IP APM, VDI, CVE-2026-145717, F5 AI Guardrails, F5 AI Red Team, CVE-2026-144435, SSRF, CISA KEV, BOD 26-04, Mandiant, Censys, zero-day"}</script>
+<script>try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme');document.documentElement.dataset.theme=t==='day'?'day':'night'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="mark" href="../../"><img src="../../assets/avatar.svg" alt="" width="40" height="40">Bade&#39;s Mod Shop</a>
+  <nav class="nav" aria-label="Sections"><a href="../../news/">News</a><a href="../../#edge">Widgets</a><a href="../../#streamdeck">Stream Deck keys</a><a href="../../#skills">Skills</a><a href="../../#plugins">Plugins</a><a href="../../#claude">Claude mods</a><a href="../../#obsidian">Obsidian</a><a href="../../#toolbox">Toolbox</a><a href="../../#support">Support</a></nav>
+  <div class="theme" role="group" aria-label="Colour mode">
+    <button type="button" data-mode="night" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>Night</button>
+    <button type="button" data-mode="day" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path stroke="currentColor" stroke-width="2.2" stroke-linecap="square" d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>Day</button>
+  </div>
+</header>
+<main id="main" class="article t-cyber">
+  <p class="crumb"><a href="../../news/">The Dispatch</a></p>
+  <header class="article-head">
+    <h1>F5&#39;s remote access gateway was hacked before a patch existed, and so was its AI firewall</h1>
+    <p class="article-dek">F5 disclosed two flaws on 9 December that attackers were already using, one in the BIG-IP box many companies put in front of virtual desktops and one in its product for policing AI models. Here is who is exposed, which hotfix to install, and why patching is only half the job.</p>
+    <p class="story-meta"><span class="topic t-cyber">Cyber</span><time datetime="2026-12-11">December 11, 2026</time><span>5 min read</span></p>
+  </header>
+  <div class="article-art"><img class="cover" src="../../media/news/covers/f5-big-ip-apm-ai-guardrails-zero-days.png" width="176" height="88" alt="" decoding="async"></div>
+  <div class="prose"><p>F5 says attackers have been running their own code on BIG-IP gateways through a flaw nobody had patched, and that a second flaw, in the product it sells to keep AI models in line, was also exploited. If your company uses BIG-IP Access Policy Manager to put staff onto virtual desktops, this is a drop-everything patch, and US federal agencies have until Saturday, 12 December, to do it.</p>
+<p>Both bugs came out on 9 December with engineering hotfixes the same day. CISA added both to its catalog of known exploited vulnerabilities that same day.</p>
+<h2>The one with no login</h2>
+<p>The serious one is CVE-2026-145717 in BIG-IP APM, the module that handles remote access and single sign-on on F5&#39;s load balancers. When APM is turned on and a VDI profile is configured, meaning the box brokers virtual desktop sessions such as Citrix or VMware Horizon, an attacker with no account can send crafted requests that make the Traffic Management Microkernel run code of their choosing. That microkernel is the engine that pushes every packet through the device.</p>
+<p>F5 calls it eval injection: input that should be treated as data gets evaluated as code. It rates it 9.8 out of 10 under CVSS 3.1 and 9.3 under the newer CVSS 4.0. The company stresses this is a data plane problem with no exposure of the management interface, which is cold comfort. The data plane is the part facing the internet by design.</p>
+<p>Affected branches are 21.1.0, 17.5.0 to 17.5.1 and 17.1.0 to 17.1.3. Other BIG-IP modules, BIG-IQ and F5&#39;s Kubernetes editions are listed as not vulnerable. Releases past end of support were simply not evaluated, so if you are still on one, assume the worst.</p>
+<p>F5 credits Magnus Stubman of Mandiant for reporting it. Neither F5 nor CISA has said who is exploiting it or how many devices were hit.</p>
+<figure class="fig"><img src="../../media/news/f5-big-ip-apm-ai-guardrails-zero-days/two-flaws.svg" alt="Two panels compare the flaws. BIG-IP APM, CVE-2026-145717: anyone can attack without logging in when APM and a VDI profile are set up, the attacker gets code running in the traffic engine, severity 9.8 or 9.3, US agency deadline 12 December. AI Guardrails and Red Team, CVE-2026-144435: only a logged-in high-level admin with a non-default private-URL setting on, the attacker can send requests to web services on the local network, severity 6.5 or 8.5, deadline 23 December." loading="lazy" decoding="async"><figcaption>The two exploited F5 flaws side by side. Sources: F5, NVD, CISA. Chart: The Dispatch.</figcaption></figure>
+<h2>How many are out there</h2>
+<p>Censys, which scans the whole internet, counted 19,009 hosts on 10 December handing out F5 APM session cookies. That number shows APM is running, not that a VDI profile is set up or which build is installed, so the truly vulnerable pool is smaller. It is still a large pool of boxes that sit on the edge of corporate networks with keys to everything behind them.</p>
+<p>Censys found no public proof-of-concept as of its write-up, only a repository advertising a private exploit for sale. It also flags a trap for anyone who patched last month: builds that fixed F5&#39;s mid-November BIG-IP flaws are older than this week&#39;s hotfixes and do not include this fix.</p>
+<h2>The AI firewall that could be turned inward</h2>
+<p>The second bug, CVE-2026-144435, sits in F5 AI Guardrails and F5 AI Red Team. Those products inspect prompts and responses for AI applications and attack your own models to find weak spots. The flaw is a server-side request forgery: a high-level administrator can make the system send HTTP requests to services on the local network, the kind that are normally unreachable from outside.</p>
+<p>This one needs a lot to go wrong first. The attacker must already hold an admin login, and a setting called <code>CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL</code> must have been switched on, which is not the default. That is why the scores split so widely, 6.5 on CVSS 3.1 against 8.5 on CVSS 4.0. F5 found and reported it itself, and says it has been exploited anyway.</p>
+<p>The fix is version 10.160.5.1; everything from 10.102.0.7 up to it is affected. F5 offers no workaround beyond removing access from anyone who is not completely trusted. Federal agencies have until 23 December.</p>
+<blockquote><p>A tool sold to fence in AI agents is still a web app with an admin panel, and it needs the same distrust.</p></blockquote>
+<h2>What to do today</h2>
+<figure class="fig"><img src="../../media/news/f5-big-ip-apm-ai-guardrails-zero-days/patch-map.svg" alt="A lookup chart. BIG-IP APM 21.1.0: install hotfix 21.1.0.4.0.48.3. BIG-IP APM 17.5.0 to 17.5.1: install 17.5.1.11.0.177.12 or 17.5.1.10.0.104.35. BIG-IP APM 17.1.0 to 17.1.3: install 17.1.3.7.0.57.4 or 17.1.3.6.0.17.20. AI Guardrails or Red Team 10.102.0.7 to anything before 10.160.5.1: upgrade to 10.160.5.1. Older BIG-IP releases past end of support were not checked by F5." loading="lazy" decoding="async"><figcaption>Which F5 fix to install. Source: F5 CVE records. Chart: The Dispatch.</figcaption></figure>
+<ol><li><strong>Find out if you are in scope.</strong> On each BIG-IP, check whether APM is provisioned and whether any access profile uses VDI. If both are true, the box is exposed.</li><li><strong>Install the matching engineering hotfix</strong> from the chart above. They are tied to specific builds, so match your exact version in F5&#39;s advisory K000163963 before you start.</li><li><strong>If you cannot patch tonight,</strong> F5&#39;s CVE record says its support team can supply an iRule, a traffic rule that runs on the box, as a stopgap. Ask for it now rather than after the weekend.</li><li><strong>Hunt, then patch, then hunt again.</strong> F5 has published indicators of compromise and warns that not every hacked box shows the same signs. CISA goes further and requires agencies to do forensic triage on this one. F5 puts it bluntly: &quot;It is not possible to prove a device has not been compromised.&quot; If a box was exposed and unpatched, consider rebuilding it and rotating any credentials it handled.</li><li><strong>For AI Guardrails or Red Team,</strong> upgrade to 10.160.5.1, check whether the private-URL setting is on and why, and audit who holds admin rights.</li></ol>
+<h2>The edge keeps being the target</h2>
+<p>Remote access gateways have been the favourite way into companies for several years running, because they are reachable by design and trusted by everything behind them. What is new this week is the second bug: AI safety tooling now has its own exploited CVE and its own federal deadline. As companies add a guard layer in front of their models, that layer becomes one more box at the edge, and attackers have shown they will look at it.</p></div>
+  <section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li><a href="https://www.cve.org/CVERecord?id=CVE-2026-145717" rel="noopener">F5 CVE record for CVE-2026-145717 (advisory K000163963)</a></li><li><a href="https://www.cve.org/CVERecord?id=CVE-2026-144435" rel="noopener">F5 CVE record for CVE-2026-144435 (advisory K000163962)</a></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog" rel="noopener">CISA, CISA Adds Six Known Exploited Vulnerabilities to Catalog (9 December 2026)</a></li><li><a href="https://censys.com/advisory/cve-2026-145717/" rel="noopener">Censys, F5 BIG-IP APM Remote Code Execution advisory</a></li><li><a href="https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html" rel="noopener">CSO Online, F5 warns of actively exploited bugs in its BIG-IP and AI security products</a></li></ol></section>
+  <p class="made">Written with AI for Bade&#39;s Mod Shop. Facts are checked against the sources above on the day of publishing; if one is wrong, <a href="https://github.com/Badeifer/badeifer.github.io/issues/new">open an issue</a>.</p>
+  <p class="tags"><span>F5</span><span>BIG-IP</span><span>BIG-IP APM</span><span>VDI</span><span>CVE-2026-145717</span><span>F5 AI Guardrails</span><span>F5 AI Red Team</span><span>CVE-2026-144435</span><span>SSRF</span><span>CISA KEV</span><span>BOD 26-04</span><span>Mandiant</span><span>Censys</span><span>zero-day</span></p>
+  <nav class="story-nav" aria-label="More stories"><span></span><a class="next-story" href="../../news/claude-tess-tno-2-dwarf-planet/"><span>Older</span>Asked for Planet Nine, Claude found a dwarf planet candidate in old NASA data</a></nav>
+</main>
+<footer class="foot">
+  <p>Bade&#39;s Mod Shop, 2026. Updates and issues on <a href="https://github.com/Badeifer">GitHub</a>. Stuck? <a href="../../#help">Get help</a>.</p>
+  <p class="fine">Privacy: no cookies, no analytics, nothing loaded from other sites. Your Night or Day choice is saved in your own browser. The site is hosted on GitHub Pages, which keeps standard server logs under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+  <p class="fine">Corsair, iCUE, Xeneon, Elgato, Stream Deck, NVIDIA, Obsidian and Claude are trademarks of their owners. These are independent projects, not made by or endorsed by them.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

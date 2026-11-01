@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <title>Timeline of the AI cryptography disclosures and the Chrome P-256 deadline</title>
+  <rect width="1600" height="900" fill="#0b0e26"/>
+  <text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">One week of warnings, then a hard date</text>
+  <text x="80" y="122" fill="#a9aecf" font-size="24">What was announced, by whom, and what it sets in motion. Dates are 2026 unless marked.</text>
+  <line x1="200" y1="190" x2="200" y2="840" stroke="#a9aecf" stroke-width="3"/>
+  <g font-size="24">
+    <circle cx="200" cy="200" r="10" fill="#a9aecf"/>
+    <text x="80" y="208" fill="#a9aecf" font-weight="700">30 Nov</text>
+    <text x="240" y="208" fill="#ede6d3">Anthropic publishes four papers on new attack ideas against lattice problems</text>
+    <text x="240" y="240" fill="#a9aecf">behind ML-KEM and ML-DSA. Cloudflare calls them theoretical. Separate from what follows.</text>
+
+    <circle cx="200" cy="300" r="10" fill="#a9aecf"/>
+    <text x="80" y="308" fill="#a9aecf" font-weight="700">2 Dec</text>
+    <text x="240" y="308" fill="#ede6d3">NSA tells national security systems to move to post-quantum crypto now, citing</text>
+    <text x="240" y="340" fill="#a9aecf">undisclosed AI-lab findings. ONCD, NSA and CISA: no immediate, widespread threat.</text>
+
+    <circle cx="200" cy="400" r="10" fill="#a9aecf"/>
+    <text x="80" y="408" fill="#a9aecf" font-weight="700">3-4 Dec</text>
+    <text x="240" y="408" fill="#ede6d3">Chrome Root Program says it will distrust CA keys on the P-256 curve.</text>
+    <text x="240" y="440" fill="#a9aecf">About 330 intermediates and 3 roots, behind roughly 25% of certificates Chrome trusts.</text>
+
+    <circle cx="200" cy="500" r="10" fill="#a9aecf"/>
+    <text x="80" y="508" fill="#a9aecf" font-weight="700">5 Dec</text>
+    <text x="240" y="508" fill="#ede6d3">Anthropic and OpenAI confirm their unreleased models found the weaknesses.</text>
+    <text x="240" y="540" fill="#a9aecf">Systems not named. Methods withheld. Post-quantum standards said to be unaffected.</text>
+
+    <circle cx="200" cy="610" r="14" fill="#ff6b6b"/>
+    <text x="80" y="618" fill="#ff6b6b" font-weight="700">15 Dec</text>
+    <text x="240" y="618" fill="#ff6b6b" font-weight="700">From here, a 90-day certificate from a P-256 CA outlives Chrome's trust in it.</text>
+    <text x="240" y="650" fill="#a9aecf">It will still be inside its validity period on 15 March and break anyway.</text>
+
+    <circle cx="200" cy="720" r="14" fill="#ff6b6b"/>
+    <text x="40" y="728" fill="#ff6b6b" font-weight="700">15 Mar 2027</text>
+    <text x="240" y="728" fill="#ff6b6b" font-weight="700">Chrome 164 and later reject any chain with a P-256 CA key, from 00:00 UTC.</text>
+    <text x="240" y="760" fill="#a9aecf">Chrome warns the date could move earlier, with less notice than usual.</text>
+
+    <circle cx="200" cy="820" r="10" fill="#a9aecf"/>
+    <text x="40" y="828" fill="#a9aecf" font-weight="700">H1 2027</text>
+    <text x="240" y="828" fill="#ede6d3">Anthropic and OpenAI aim to finish their own post-quantum migration.</text>
+  </g>
+</svg>

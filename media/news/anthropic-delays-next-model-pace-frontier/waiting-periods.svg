@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif">
+  <title>The three waiting periods in Anthropic's 30 November 2026 announcement, in days</title>
+  <rect width="1600" height="860" fill="#0b0e26"/>
+  <text x="80" y="80" fill="#ede6d3" font-size="40" font-weight="700">Three clocks: what Anthropic did, and what it wants written into law</text>
+  <text x="80" y="122" fill="#a9aecf" font-size="24">Length in days. Source: Dario Amodei, "We must pace the frontier, part 2", 30 November 2026.</text>
+
+  <g stroke="#a9aecf" stroke-opacity="0.25" stroke-width="2">
+    <line x1="560" y1="180" x2="560" y2="740"/>
+    <line x1="780" y1="180" x2="780" y2="740"/>
+    <line x1="1000" y1="180" x2="1000" y2="740"/>
+    <line x1="1220" y1="180" x2="1220" y2="740"/>
+    <line x1="1440" y1="180" x2="1440" y2="740"/>
+  </g>
+  <line x1="340" y1="740" x2="1500" y2="740" stroke="#a9aecf" stroke-opacity="0.6" stroke-width="2"/>
+  <g fill="#a9aecf" font-size="22" text-anchor="middle">
+    <text x="340" y="780">0</text>
+    <text x="560" y="780">20</text>
+    <text x="780" y="780">40</text>
+    <text x="1000" y="780">60</text>
+    <text x="1220" y="780">80</text>
+    <text x="1440" y="780">100 days</text>
+  </g>
+
+  <!-- 11 px per day, x0 = 340 -->
+  <g font-size="24">
+    <text x="80" y="232" fill="#ede6d3" font-weight="700">Pretraining delay</text>
+    <text x="80" y="264" fill="#a9aecf">Done, voluntary</text>
+    <rect x="340" y="206" width="462" height="56" fill="#c59bff"/>
+    <text x="822" y="232" fill="#ede6d3">at least 6 weeks (42 days)</text>
+    <text x="822" y="262" fill="#a9aecf">November to January, extendable</text>
+
+    <text x="80" y="402" fill="#ede6d3" font-weight="700">Self-improvement wait</text>
+    <text x="80" y="434" fill="#a9aecf">Done, voluntary trial</text>
+    <rect x="340" y="376" width="154" height="56" fill="#c59bff"/>
+    <text x="514" y="402" fill="#ede6d3">14 days</text>
+    <text x="514" y="432" fill="#a9aecf">new frontier model not used to research its successor</text>
+
+    <text x="80" y="572" fill="#ede6d3" font-weight="700">Proposed legal minimum</text>
+    <text x="80" y="604" fill="#a9aecf">Asks Congress</text>
+    <rect x="340" y="546" width="660" height="56" fill="none" stroke="#c59bff" stroke-width="3"/>
+    <rect x="1000" y="546" width="330" height="56" fill="#c59bff" fill-opacity="0.35" stroke="#c59bff" stroke-width="3" stroke-dasharray="10 8"/>
+    <text x="1350" y="572" fill="#ede6d3">60 to 90 days</text>
+    <text x="1350" y="602" fill="#a9aecf">an agency could extend it</text>
+  </g>
+  <text x="80" y="830" fill="#a9aecf" font-size="22">Safety, alignment and security research are exempt from both self-improvement waits. Chart: The Dispatch.</text>
+</svg>
